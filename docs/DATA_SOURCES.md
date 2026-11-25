@@ -28,10 +28,10 @@ All data used in this repository are open and citable. Raw files live in `data/r
 | Version / file | `moc_dem.tif` (mosaic/clip prepared by the author). **Original granule ID(s): to confirm with the author** |
 | Access date | **to confirm** (local file dated 2025-04-07) |
 | License | ASF DAAC data use terms; DEM derived from SRTM (public domain). Cite as below |
-| Citation | ASF DAAC (2015). ALOS PALSAR Radiometric Terrain Corrected high res. Includes material © JAXA/METI 2007. https://doi.org/10.5067/Z97HFCNKR6VA (**DOI to verify on the ASF page before publishing**) |
+| Citation | ASF DAAC. (2014). ALOS PALSAR High Resolution Radiometric Terrain Corrected Product [Data set]. NASA Alaska Satellite Facility Distributed Active Archive Center. https://doi.org/10.5067/Z97HFCNKR6VA (DOI checked 2026-11-25: resolves to `ALOS_PSR_RTC_HIGH`, version 1, on NASA Earthdata). A JAXA/METI copyright line was not found on the current ASF/Earthdata pages, so none is added |
 | How to download | ASF Vertex → ALOS PALSAR → RTC High-Res product (zip contains `*.dem.tif`) |
 | Local path | `data/raw/dem/alos_palsar/moc_dem.tif` |
-| Notes | GeoTIFF, UInt16, NoData 32767, LZW; 11120 × 14624 px at 12.5 m; CRS **WGS 84 / UTM 23S (EPSG:32723)**; extent ≈ 44.44–43.13°W, 15.61–17.26°S; elevation 462–1226 m (GDAL statistics). The 12.5 m DEM in RTC products is **resampled from a ~30 m source DEM (SRTM)**, so effective resolution is ~30 m. It is a surface model (includes buildings/trees). Inside the urban perimeter it is on average 11.1 m lower than GLO-30 with a small spread (SD 2.2 m; `dem_sensitivity_agreement.csv`), consistent with ellipsoidal heights (ASF RTC) vs EGM2008 geoid heights (GLO-30); a near-constant offset does not affect slope or HAND. SHA256 `6E8131EE1DF8B1577502C6EDCF7D077848DE8A724B826460A76762C7E0E11DEB` |
+| Notes | GeoTIFF, UInt16, NoData 32767, LZW; 11120 × 14624 px at 12.5 m; CRS **WGS 84 / UTM 23S (EPSG:32723)**; extent ≈ 44.44–43.13°W, 15.61–17.26°S; elevation 462–1226 m (GDAL statistics). The 12.5 m DEM in RTC products is **resampled from a ~30 m source DEM** (Earthdata RTC project page, checked 2026-11-25: SRTM GL1, 1 arc-second, EGM96, converted to ellipsoid heights with ASF MapReady `geoid_adjust`; ASF warns it should not replace a regular DEM). Effective resolution is ~30 m. It is a surface model (includes buildings/trees). Inside the urban perimeter it is on average 11.1 m lower than GLO-30 with a small spread (SD 2.2 m; `dem_sensitivity_agreement.csv`), as expected from ellipsoidal heights (ASF RTC, confirmed on the Earthdata page) vs EGM2008 geoid heights (GLO-30); a near-constant offset does not affect slope or HAND. SHA256 `6E8131EE1DF8B1577502C6EDCF7D077848DE8A724B826460A76762C7E0E11DEB` |
 
 ## planning_regions — Planning Regions of Montes Claros (urban perimeter)
 
@@ -110,9 +110,9 @@ All data used in this repository are open and citable. Raw files live in `data/r
 | Version / file | Tiles `Copernicus_DSM_COG_10_{S17,S18}_00_{W044,W045}_00_DEM.tif` |
 | Access date | 2026-11-24 |
 | License | Copernicus DEM licence (free use with attribution) |
-| Citation | © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved |
+| Citation | © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved (notice required by the Copernicus Data Space Ecosystem COP-DEM page, checked 2026-11-25). DOI: https://doi.org/10.5270/ESA-c5d3d65 |
 | How to download | `01_download_data.py` |
-| Notes | EPSG:4326, 1 arc-second, float32, surface model (DSM). Tiles cover 45–43°W, 18–16°S |
+| Notes | EPSG:4326, 1 arc-second, float32, surface model (DSM); vertical datum EGM2008 (EPSG:3855); TanDEM-X acquisitions 2011–2015 (some gaps filled with older DEMs). Source: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM (checked 2026-11-25). Montes Claros tiles cover 45–43°W, 18–16°S |
 
 ## dem_fabdem — FABDEM V1-2 (bare-earth DEM)
 

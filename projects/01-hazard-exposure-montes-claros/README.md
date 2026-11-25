@@ -133,7 +133,7 @@ The Planning Regions and the Atlas streams are not distributed here (see Data). 
 
 Author: Samuel Marques. Code under the MIT licence; text and figures under CC BY 4.0.
 
-Data: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); ALOS PALSAR RTC DEM (ASF DAAC, includes material © JAXA/METI 2007); FABDEM V1-2 (Hawker et al., 2022, *Environ. Res. Lett.* 17, 024016; produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); Google Open Buildings v3 (Sirko et al., 2021); IBGE, Censo Demográfico 2022; Kontur Population (2023); CPRM/SGB (2012, 2014); Leite (2006) and Montes Claros Decree 3,393/2016 for the Planning Regions; Leite & Marques (2026), *Atlas hidrográfico de Montes Claros – MG*, Editora Unimontes, ISBN 978-85-7739-852-2; Natural Earth.
+Data: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); ALOS PALSAR RTC DEM (ASF DAAC, 2014, https://doi.org/10.5067/Z97HFCNKR6VA); FABDEM V1-2 (Hawker et al., 2022, *Environ. Res. Lett.* 17, 024016; produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); Google Open Buildings v3 (Sirko et al., 2021); IBGE, Censo Demográfico 2022; Kontur Population (2023); CPRM/SGB (2012, 2014); Leite (2006) and Montes Claros Decree 3,393/2016 for the Planning Regions; Leite & Marques (2026), *Atlas hidrográfico de Montes Claros – MG*, Editora Unimontes, ISBN 978-85-7739-852-2; Natural Earth.
 
 Suggested citation:
 
