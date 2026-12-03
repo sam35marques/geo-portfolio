@@ -57,6 +57,7 @@ Across 41 populated H3 r8 cells, the dasymetric estimate and Kontur Population a
 - No official reference exists for Janaúba, so the HAND zone is not checked against an SGB chart, and the stream threshold is borrowed from Montes Claros.
 - HAND is a terrain index, not a flood model. On a large river regulated by a reservoir, floods can rise more than 3 m.
 - GLO-30 is a 30 m surface model; population per building follows footprint area and ignores building height and use.
+- The Gorutuba River and the Bico da Pedra reservoir on the maps come from the IBGE BC250 (1:250,000) and are drawn for orientation only; they are not used in any calculation.
 
 The full list, data table, licences and reproduction steps are in the [case study on GitHub](https://github.com/sam35marques/geo-portfolio/tree/main/projects/01b-hazard-exposure-janauba).
 

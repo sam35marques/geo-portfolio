@@ -218,7 +218,24 @@ Same providers, licences and citations as the Montes Claros entries above; only 
 
 No SGB/CPRM susceptibility chart or risk-sector map was found for Janaúba (RIGEO search, 2026-11-25).
 
+## ibge_bc250 — IBGE Continuous Cartographic Base 1:250,000 (BC250), version 2023
+
+| Field | Content |
+|---|---|
+| ID | `bc250_zip` (path), `hydrography` (block in `config/janauba.yaml`) |
+| Layer / project | named rivers (`hid_trecho_drenagem_l`) and water bodies (`hid_massa_dagua_a`); P01 · Janaúba, **map context only** (Gorutuba River, Bico da Pedra reservoir) |
+| Provider and URL | IBGE — https://www.ibge.gov.br/geociencias/cartas-e-mapas/bases-cartograficas-continuas/15759-brasil.html ; file: https://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bc250/versao2023/geopackage/bc250_2023_11_23.zip |
+| Version / file | `bc250_2023_11_23.zip` (873,513,723 bytes) holding `bc250_2023_11_23.gpkg` (whole Brazil) |
+| Access date | 2026-12-03 |
+| License | IBGE open data: free use and redistribution with source citation |
+| Citation | IBGE. Base Cartográfica Contínua do Brasil, escala 1:250.000 – BC250: versão 2023. Rio de Janeiro: IBGE, 2023. |
+| How to download | direct download of the zip (URL above); read without unzipping by `13_named_hydrography.py` (`/vsizip/`) |
+| Local path | `data/raw/hydrography/ibge_bc250/bc250_2023_11_23.zip` |
+| Notes | 1:250,000 scale: positions are generalised, so the BC250 Gorutuba does not match the GLO-30 streams line by line. Not used in any calculation. BC250 spells the reservoir "Represa Bico de Pedra"; maps use the local name "Bico da Pedra". |
+
 ## Derived layers (not raw)
+
+- `data/interim/p01/janauba/hydro_bc250.gpkg` — BC250 named drainage (layer `rivers`, dissolved by name) and water bodies (layer `waterbodies`), clipped to the Janaúba municipality + 5 km, written by `13_named_hydrography.py`. Map context only.
 
 - `data/interim/p01/janauba/streams_derived_urban.gpkg` — stream network derived from GLO-30 (contributing area ≥ 2 km²), clipped to the Janaúba urban area, written by `08_figures.py` for the map background.
 

@@ -16,6 +16,12 @@ Before modelling, each project also records its **analysis frame**: question, un
 
 ---
 
+## 2026-12-03 — Named rivers and reservoir on the Janaúba maps: IBGE BC250 2023  [P01 · Janaúba]
+- Decision: show and label the Gorutuba River and the Bico da Pedra reservoir on the location board and the web map, from the IBGE BC250 2023 (1:250,000). New step `13_named_hydrography.py` clips the named drainage and water bodies to the municipality + 5 km; `08_figures.py` and `09_web_map.py` draw them only when `config/<city>.yaml` has a `hydrography` block.
+- Alternatives considered: OpenStreetMap waterways (ODbL, finer, but the Overpass API did not respond on 2026-11-25); ANA hydrography (BHO, 1:250,000-based, larger download, names less complete for small streams).
+- Reason: official IBGE source already used in the project, open with citation, holds both the river names and the reservoir polygon.
+- Consequence / sensitivity: context only. The analysis drainage is still derived from GLO-30, so no result changes. At 1:250,000 the BC250 river does not always follow the GLO-30 streams; this is stated on the map ("IBGE BC250") and in the README. Labels go where the river is farthest from the urban area, so they do not cover the city. The reservoir area is not quoted (the layer is clipped).
+
 ## 2026-11-25 — Same study for Janaúba (MG): what changes and what does not  [P01 · Janaúba]
 - Decision: run the unchanged P01 pipeline for Janaúba, the second most populous city of the Minas Gerais semi-arid region, crossed by the Gorutuba River (tributary of the Verde Grande, São Francisco basin), with the Bico da Pedra reservoir on the Janaúba–Porteirinha border. It is a full case study of its own (`projects/01b-hazard-exposure-janauba/`), not a comparison with Montes Claros. Code stays in P01; only `config/janauba.yaml` changes.
 - Same parameters as Montes Claros: GLO-30 at 30 m, slope ≥ 30%, streams ≥ 2 km² (1 and 3 km² sensitivity), HAND ≤ 3 m (1, 2, 5 m sensitivity), Open Buildings confidence 0.75 (0.65/0.70 sensitivity), representative-point exposure, H3 r8.

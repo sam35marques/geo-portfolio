@@ -26,6 +26,7 @@ This is an **exposure** study. It counts people in hazard-prone areas. It does n
 | Population and urban area | IBGE Census 2022, tracts with attributes | census tract | 2022 | IBGE open data, cite source |
 | Population (comparison) | Kontur Population, Brazil | H3 r8 (~0.7 km²) | release 2023-11-01 | CC BY 4.0 |
 | Base maps | Natural Earth; IBGE municipal and state meshes | 1:50M; IBGE | current | public domain; IBGE open data |
+| Named river and reservoir (map context) | IBGE BC250 (Continuous Cartographic Base) | 1:250,000 | version 2023 | IBGE open data, cite source |
 
 Full details (URLs, access dates, file names, citations): [`docs/DATA_SOURCES.md`](../../docs/DATA_SOURCES.md).
 
@@ -75,6 +76,7 @@ Steep slopes are shown in [`slope_steep.png`](outputs/figures/slope_steep.png).
 - **Truncated basin.** The 25 km domain does not hold the whole Gorutuba basin. Upstream area is underestimated, but every stream ≥ 2 km² inside the city is still present, so HAND is not affected.
 - **Cells without HAND.** 50 buildings (100 residents, 0.17%) drain to a closed low point before reaching a stream and have no HAND value; they count as not exposed. See [`hand_undefined.csv`](outputs/tables/hand_undefined.csv).
 - **Study area from census tracts.** Urban tracts include some empty land at the edges (the long wedges in the maps). H3 cells are kept only when their centre is in the urban area and the whole cell is inside the building export box: the 44 cells hold 12,071 of the 13,417 exposed residents.
+- **Map context at 1:250,000.** The Gorutuba River and the Bico da Pedra reservoir on the maps come from the IBGE BC250. At that scale the river line does not always follow the streams derived from GLO-30. It is drawn for orientation only and is not used in any calculation.
 - **30 m surface model.** GLO-30 includes roofs and trees, and smooths small channels and short slopes.
 - **Population.** Population per building follows footprint area and ignores building height and use.
 
@@ -100,6 +102,7 @@ python $S/05_buildings_population.py --city janauba
 python $S/06_exposure.py --city janauba
 python $S/07_h3_kontur.py --city janauba
 python $S/12_dem_sensitivity.py --city janauba
+python $S/13_named_hydrography.py --city janauba  # IBGE BC250 zip in data/raw/hydrography/ibge_bc250/
 python $S/08_figures.py --city janauba
 python $S/09_web_map.py --city janauba
 python $S/10_one_pager.py --city janauba
@@ -110,7 +113,7 @@ python $S/11_site_assets.py --city janauba
 
 Author: Samuel Marques. Code under the MIT licence; text and figures under CC BY 4.0.
 
-Data: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); FABDEM V1-2 (Hawker et al., 2022, *Environ. Res. Lett.* 17, 024016; produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); Google Open Buildings v3 (Sirko et al., 2021); IBGE, Censo Demográfico 2022; Kontur Population (2023); Natural Earth.
+Data: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); FABDEM V1-2 (Hawker et al., 2022, *Environ. Res. Lett.* 17, 024016; produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); Google Open Buildings v3 (Sirko et al., 2021); IBGE, Censo Demográfico 2022; IBGE, Base Cartográfica Contínua do Brasil 1:250.000 (BC250), versão 2023; Kontur Population (2023); Natural Earth.
 
 Suggested citation:
 

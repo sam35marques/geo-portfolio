@@ -48,6 +48,7 @@ LOC_RECT = [0.226, 0.715, 0.085, 0.19]     # localizador (canto superior esquerd
 CARD_X, CARD_W = 0.735, 0.24
 INK, INK2, MUTED = dash.DASH["ink"], dash.DASH["ink2"], dash.DASH["muted"]
 OKABE = carto.OKABE_ITO
+WATER_FILL = "#CFE3F7"    # represas e lagos (mesma família de azul dos córregos)
 fmt = dash.fmt_int
 REPO = "github.com/sam35marques/geo-portfolio"
 
@@ -89,6 +90,66 @@ def derived_streams(cfg, aoi):
     out = cfg["paths"]["interim_p01"] / "streams_derived_urban.gpkg"
     s.to_file(out, layer="streams", driver="GPKG")
     return s
+
+
+def load_named_hydro(cfg):
+    """Rios e represas com nome (IBGE BC250, passo 13), só para contexto; None se não houver.
+
+    Devolve dict com: rivers (só os listados em hydrography.river_labels), water
+    (só os de hydrography.waterbody_labels) e os rótulos em inglês na coluna "label".
+    """
+    f = cfg["paths"]["interim_p01"] / "hydro_bc250.gpkg"
+    if "hydrography" not in cfg or not f.exists():
+        return None
+    hy = cfg["hydrography"]
+    rivers = gpd.read_file(f, layer="rivers")
+    rivers = rivers[rivers["nome"].isin(hy["river_labels"])].copy()
+    rivers["label"] = rivers["nome"].map(hy["river_labels"])
+    water = gpd.read_file(f, layer="waterbodies")
+    water = water[water["nome"].isin(hy["waterbody_labels"])].copy()
+    water["label"] = water["nome"].map(hy["waterbody_labels"])
+    return {"rivers": rivers, "water": water}
+
+
+def draw_named_hydro(ax, hydro, lw=1.4, zorder=3.6):
+    """Desenha represas (preenchidas) e rios nomeados (linha mais grossa que os córregos)."""
+    if len(hydro["water"]):
+        hydro["water"].plot(ax=ax, color=WATER_FILL, edgecolor=dash.STREAM, linewidth=0.5, zorder=zorder)
+    if len(hydro["rivers"]):
+        hydro["rivers"].plot(ax=ax, color=dash.STREAM, linewidth=lw, zorder=zorder + 0.1)
+
+
+def label_along(ax, line, text, avoid=None, size=8.5, dy=0):
+    """Rótulo em itálico (convenção para hidrografia) ao longo de uma linha.
+
+    Sem `avoid`, fica no meio do trecho visível. Com `avoid` (ex.: a área urbana),
+    vai para o ponto do trecho visível MAIS DISTANTE dela, para o texto não cobrir
+    a cidade (regra: rótulos e balões fora da área mapeada). O texto gira conforme o trecho.
+    """
+    from shapely.geometry import box as sbox
+    x0, x1 = ax.get_xlim()
+    y0, y1 = ax.get_ylim()
+    view = sbox(x0, y0, x1, y1).buffer(-(x1 - x0) * 0.08)
+    seg = line.intersection(view)
+    if seg.is_empty:
+        return
+    parts = list(seg.geoms) if seg.geom_type == "MultiLineString" else [seg]
+    parts = [g for g in parts if g.length > (x1 - x0) * 0.12]   # só trechos que cabem o texto
+    if not parts:
+        return
+    if avoid is None:
+        seg, t = max(parts, key=lambda g: g.length), 0.5
+    else:   # candidatos em todos os trechos; fica o mais distante da área a evitar
+        cands = [(g, f) for g in parts for f in np.linspace(0.15, 0.85, 29)]
+        seg, t = max(cands, key=lambda c: avoid.distance(c[0].interpolate(c[1], normalized=True)))
+    pt = seg.interpolate(t, normalized=True)
+    a = seg.interpolate(max(t - 0.03, 0), normalized=True)
+    b = seg.interpolate(min(t + 0.03, 1), normalized=True)
+    ang = np.degrees(np.arctan2(b.y - a.y, b.x - a.x))
+    ang = ang - 180 if ang > 90 else ang + 180 if ang < -90 else ang
+    ax.text(pt.x, pt.y + dy, text, rotation=ang, rotation_mode="anchor", ha="center", va="bottom",
+            fontsize=size, style="italic", color=dash.STREAM, weight="semibold", zorder=8,
+            path_effects=[pe.withStroke(linewidth=2.6, foreground="white")])
 
 
 def study_area_table(cfg, aoi, regions):
@@ -183,11 +244,11 @@ def place_callouts(D, ax, ctx, hexes, points, w, h, step=250, margin=250):
 
 
 def legend_swatches(D, x, y, items, size=9.5, step=0.034, box=(0.022, 0.024)):
-    """Amostras de cor (ou linhas) num cartão. items = [(cor, rótulo, "box" | "line")]."""
+    """Amostras de cor (ou linhas) num cartão. items = [(cor, rótulo, "box" | "line" | "thick")]."""
     for color, label, kind in items:
-        if kind == "line":
+        if kind in ("line", "thick"):
             D.fig.add_artist(plt.Line2D([x, x + box[0]], [y - 0.004, y - 0.004], transform=D.fig.transFigure,
-                                        color=color, lw=1.8, zorder=3))
+                                        color=color, lw=1.8 if kind == "line" else 3.4, zorder=3))
         else:
             is_white = isinstance(color, str) and color.lower() in ("white", "#ffffff")
             ec = "#C9CDDC" if is_white else "white"   # borda visível só para amostra branca
@@ -249,16 +310,37 @@ def board_location(ctx, sa, mun):
     mun_m.plot(ax=a2, color="#E9EBF4", edgecolor=INK2, linewidth=0.9)
     ctx["aoi"].plot(ax=a2, color="#9AA3C7", edgecolor=INK, linewidth=0.8)
     a2.set_aspect("equal"); a2.axis("off")
+    hydro = ctx["hydro"]
+    if hydro is not None:
+        mpoly = mun_m.geometry.iloc[0]
+        draw_named_hydro(a2, {"rivers": gpd.clip(hydro["rivers"], mpoly), "water": hydro["water"]}, lw=1.1)
+        mx0, my0, mx1, my1 = mun_m.total_bounds
+        a2.set_xlim(mx0 - 1500, mx1 + 1500); a2.set_ylim(my0 - 9000, my1 + 9000)
+        a2.apply_aspect()
+        for _, r in gpd.clip(hydro["rivers"], mpoly).iterrows():
+            label_along(a2, r.geometry, r["label"], size=8)   # meio do trecho: longe do título
+        for _, w in hydro["water"].iterrows():
+            c = w.geometry.intersection(mpoly.buffer(3000)).representative_point()
+            a2.annotate(w["label"].replace(" Reservoir", "\nReservoir"), (c.x, c.y), xytext=(-14, -18),
+                        textcoords="offset points", ha="right", va="top", fontsize=7.8, style="italic",
+                        color=dash.STREAM, weight="semibold", zorder=8,
+                        arrowprops=dict(arrowstyle="-", color=dash.STREAM, lw=0.6),
+                        path_effects=[pe.withStroke(linewidth=2.6, foreground="white")])
     a2.text(0.02, 0.99, f"b) Municipality and {AOI_LABEL}", transform=a2.transAxes, fontsize=9.5,
             weight="semibold", va="top")
     mx0, my0, mx1, my1 = mun_m.total_bounds
-    dash.scalebar(a2, mx1 - 10000, my0 + 2000, km=10)
+    dash.scalebar(a2, mx1 - 10000, my0 + (2000 if hydro is None else -6500), km=10)
 
     # (c) perímetro com as Regiões de Planejamento nomeadas
     a3 = D.fig.add_axes([0.445, 0.075, 0.27, 0.835])
     vx0, vx1 = dash.city_base(a3, ctx["aoi"], ctx["regions"], ctx["streams"], ctx["extent"], labels=True,
                               fill="#F7F8FC")
     x0, y0, x1, y1 = ctx["extent"]
+    if ctx["hydro"] is not None:
+        draw_named_hydro(a3, ctx["hydro"], lw=2.2)
+        for _, r in ctx["hydro"]["rivers"].iterrows():
+            label_along(a3, r.geometry, r["label"], avoid=ctx["poly"], size=9.5)
+        a3.set_xlim(vx0, vx1); a3.set_ylim(y0, y1)
     c_title = (f"c) Urban perimeter: {sa.planning_regions} Planning Regions" if HAS_REGIONS
                else f"c) {AOI_LABEL.capitalize()} and streams")
     a3.text(0.02, 0.99, c_title, transform=a3.transAxes,
@@ -269,8 +351,10 @@ def board_location(ctx, sa, mun):
     yy = D.card(CARD_X, 0.585, CARD_W, 0.325, "Legend")
     legend_swatches(D, CARD_X + 0.016, yy, [
         ("#D3D7E6", "Brazil (states)", "box"), ("#9AA3C7", f"{sa.state} / {AOI_LABEL}", "box"),
-        (OKABE["vermillion"], CITY, "box"), ("#E9EBF4", "municipality", "box")] + base_items(),
-        size=9, step=0.031)
+        (OKABE["vermillion"], CITY, "box"), ("#E9EBF4", "municipality", "box")] + base_items()
+        + ([(dash.STREAM, "named river (IBGE BC250)", "thick"), (WATER_FILL, "reservoir (IBGE BC250)", "box")]
+           if ctx["hydro"] is not None else []),
+        size=9, step=0.031 if ctx["hydro"] is None else 0.027)
     yy = D.card(CARD_X, 0.31, CARD_W, 0.25, "About the study area")
     units = (f"It is divided into {sa.planning_regions} Planning Regions, the units used here to report results. "
              if HAS_REGIONS else
@@ -286,7 +370,8 @@ def board_location(ctx, sa, mun):
                  else "Streams derived from Copernicus GLO-30. ")
     D.text(CARD_X + 0.014, yy, CARD_W - 0.028,
            "Natural Earth (countries) · IBGE state and municipal boundaries · IBGE Census 2022 · "
-           + src_units + "Maps b–c: SIRGAS 2000 / UTM 23S.", size=9, spacing=1.45)
+           + src_units + ("Named rivers and reservoir: IBGE BC250 2023 (1:250,000). " if ctx["hydro"] is not None else "")
+           + "Maps b–c: SIRGAS 2000 / UTM 23S.", size=9, spacing=1.45)
     D.footer("Data: Natural Earth · IBGE · " + SRC_BASE, REPO)
     print("location:", *D.save(MAPS / f"location_{ctx['city_key']}"))
     plt.close(D.fig)
@@ -622,6 +707,7 @@ def build_context(city: str):
         "lonlat": (sa.perimeter_centroid_lon, sa.perimeter_centroid_lat),
         "hexes": gpd.read_file(out / "exposure_h3_r8.gpkg").to_crs(aoi.crs),
         "city_key": city, "has_atlas": has_atlas, "has_sgb": has_layer(cfg, "sgb_inundation_2014"),
+        "hydro": load_named_hydro(cfg),
     }
 
     ex = pd.read_csv(TABLES / "exposure_summary.csv")

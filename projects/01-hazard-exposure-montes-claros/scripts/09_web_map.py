@@ -68,7 +68,8 @@ def main(city: str) -> None:
     # fundo OpenStreetMap (sem chave de API), com opacidade reduzida para ficar discreto
     attrib = ('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · '
               "Data: IBGE Census 2022 · Google Open Buildings v3 · Copernicus GLO-30 · "
-              "Kontur Population (CC BY 4.0) · " + ("SGB/CPRM 2012 · " if has_sgb12 else "") + "Map: Samuel Marques")
+              "Kontur Population (CC BY 4.0) · " + ("SGB/CPRM 2012 · " if has_sgb12 else "")
+              + ("IBGE BC250 2023 · " if "hydrography" in cfg else "") + "Map: Samuel Marques")
     folium.TileLayer("OpenStreetMap", attr=attrib, name="Basemap", opacity=0.45, control=False).add_to(m)
 
     # --- Exposed residents --------------------------------------------------------
@@ -115,6 +116,23 @@ def main(city: str) -> None:
     folium.GeoJson(steep, name=f"Slopes ≥ {s_thr}%", show=False,
                    style_function=lambda f: {"fillColor": carto.OKABE_ITO["vermillion"], "color": carto.OKABE_ITO["vermillion"],
                                              "weight": 0.3, "fillOpacity": 0.55}).add_to(m)
+
+    # --- hidrografia nomeada (IBGE BC250, passo 13): só contexto ----------------------
+    hydro_f = I / "hydro_bc250.gpkg"
+    if "hydrography" in cfg and hydro_f.exists():
+        hy = cfg["hydrography"]
+        wb = gpd.read_file(hydro_f, layer="waterbodies").to_crs(4326)
+        wb = wb[wb["nome"].isin(hy["waterbody_labels"])].assign(label=lambda d: d["nome"].map(hy["waterbody_labels"]))
+        rv = gpd.read_file(hydro_f, layer="rivers").to_crs(4326)
+        rv = rv[rv["nome"].isin(hy["river_labels"])].assign(label=lambda d: d["nome"].map(hy["river_labels"]))
+        grp = folium.FeatureGroup(name="Named rivers and reservoir (IBGE BC250)", show=True)
+        folium.GeoJson(wb[["label", "geometry"]], style_function=lambda f: {
+            "fillColor": "#CFE3F7", "color": "#2b7bba", "weight": 1, "fillOpacity": 0.7},
+            tooltip=folium.GeoJsonTooltip(fields=["label"], labels=False)).add_to(grp)
+        folium.GeoJson(rv[["label", "geometry"]].assign(geometry=lambda d: d.simplify(0.0002)),
+                       style_function=lambda f: {"color": "#2b7bba", "weight": 3, "opacity": 0.9},
+                       tooltip=folium.GeoJsonTooltip(fields=["label"], labels=False)).add_to(grp)
+        grp.add_to(m)
 
     # --- SGB 2012 --------------------------------------------------------------------
     if has_sgb12:   # só para cidades com setores do SGB no YAML
