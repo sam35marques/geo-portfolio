@@ -1,5 +1,20 @@
 ---
-title: "CV"
+title: "CV and contact"
 ---
 
-*A PDF CV will be linked here.*
+## Contact
+
+The best way to reach me is a message on LinkedIn.
+
+[LinkedIn](https://www.linkedin.com/in/samuel-marques-6b125a137){.btn .btn-primary}
+[GitHub](https://github.com/sam35marques){.btn .btn-outline-primary}
+[ORCID](https://orcid.org/0000-0002-0296-3164){.btn .btn-outline-primary}
+[Lattes](http://lattes.cnpq.br/1976930947988738){.btn .btn-outline-primary}
+
+Lattes is the Brazilian national database of academic CVs. My full list of publications is there, in Portuguese.
+
+I live in Montes Claros, Brazil (UTC−3), and I am available for remote work.
+
+## CV
+
+The PDF version will be added here soon. Until then, [About](about.qmd) gives a short summary of my experience, and [Projects](projects.qmd) shows my work.

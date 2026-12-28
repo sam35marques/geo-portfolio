@@ -2,8 +2,24 @@
 title: "About"
 ---
 
-*Draft — to be reviewed by the author before publishing.*
+I am a geographer and GIS analyst in Montes Claros, in the north of Minas Gerais, Brazil. I have worked with spatial data for more than eight years, mostly on questions that cities have to answer: who owns the land, where water flows and how land use changes.
 
-Geographer and GIS professional with 8+ years of experience in multipurpose cadastre, land regularization (REURB), urban drainage and hydrographic mapping. MSc in land-use scenario modelling; PhD candidate at Unimontes.
+## What I have worked on
 
-I am a GIS analyst who uses Python (GeoPandas, Rasterio, Google Earth Engine), not a software developer. I have studied PostGIS and SQL but have not used them in production.
+- **Multipurpose technical cadastre of Montes Claros:** I coordinated teams of 25 to 35 people who built and checked the city's spatial database.
+- **Land regularization (REURB):** GIS work for the city government (Prefeitura de Montes Claros).
+- **Urban drainage:** GIS for the city's macro-drainage plan.
+- **Atlas Hidrográfico de Montes Claros:** co-author and organiser of the city's hydrographic atlas.
+
+## Research
+
+My master's degree in Geography modelled land-use scenarios with cellular automata and neural networks (MOLUSCE). I am now a PhD candidate at Unimontes, the State University of Montes Claros.
+
+## How I work
+
+I work in QGIS and use Python as an analyst (GeoPandas, Rasterio, Google Earth Engine, Folium). I am not a software developer. I have studied SQL and PostGIS but have not used them in production.
+
+The studies on this site use open data only. Each one lists its sources, limits and code, so that other people can check it or run it for another city.
+
+[See the projects](projects.qmd){.btn .btn-primary}
+[CV and contact](cv.qmd){.btn .btn-outline-primary}
