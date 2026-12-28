@@ -15,7 +15,7 @@
 )
 
 = Summary
-Geographer with more than eight years of experience in GIS and remote sensing, from satellite image processing to maps and technical reports. I work on land use and land cover classification, change detection in time series, predictive modelling and environmental monitoring, mainly in the Cerrado and Caatinga biomes of Brazil. I have coordinated a team of up to 35 people, with guidance of junior staff and quality control of spatial data. I hold a master's degree in Geography and am a PhD candidate at Unimontes (State University of Montes Claros).
+Geographer with more than eight years of experience in GIS and remote sensing, from satellite image processing to maps and technical reports. I work on land use and land cover classification, change detection in time series, predictive modelling and environmental monitoring, mainly in the Cerrado and Caatinga biomes of Brazil. I have coordinated a team of 25 to 35 people, with guidance of junior staff and quality control of spatial data. I hold a master's degree in Geography and am a PhD candidate at Unimontes (State University of Montes Claros).
 
 = Skills
 - *Remote sensing:* processing and classification of Landsat and Sentinel-2 images; spectral indices; land surface temperature, evapotranspiration and digital elevation models
@@ -36,7 +36,7 @@ _Senior Advisor in GIS and Land Administration · GIS Coordinator for Urban Land
 
 == FADENOR / Geoprocessing Laboratory, Unimontes
 _GIS Project Coordinator · GIS Analyst_
-- Coordinated a multidisciplinary team of up to 35 staff and scholarship holders that built the georeferenced cadastral database of Montes Claros (multipurpose technical cadastre)
+- Coordinated a multidisciplinary team of 25 to 35 staff and scholarship holders that built the georeferenced cadastral database of Montes Claros (multipurpose technical cadastre)
 - Set up routines to organise, validate and check the data, with targets and delivery schedules
 - Guided junior staff and reviewed the team's products
 - Supervised and validated the GIS of the city's macro-drainage plan: elevation models, drainage network and flood-prone areas
@@ -53,7 +53,7 @@ _GIS Project Coordinator · GIS Analyst_
 
 = Education
 - *PhD in Geography*, Unimontes, 2025 – in progress
-- *Master's in Geography*, Unimontes, 2023 – 2025
+- *Master's in Geography*, Unimontes, 2023 – 2025 (FAPEMIG scholarship)
 - *Teaching degree in Geography* (_Licenciatura_), Unimontes, 2018 – 2022
 - *IT technician* (Pronatec), 2013 – 2014
 

@@ -6,7 +6,7 @@ Sou geógrafo e analista de SIG em Montes Claros, no norte de Minas Gerais. Trab
 
 ## Onde atuei
 
-- **Cadastro Técnico Multifinalitário de Montes Claros:** coordenei equipes de 25 a 35 pessoas que montaram e conferiram a base espacial da cidade.
+- **Cadastro Técnico Multifinalitário de Montes Claros:** coordenei uma equipe de 25 a 35 pessoas que montou e conferiu a base espacial da cidade.
 - **Regularização fundiária (REURB):** trabalho de SIG para a Prefeitura de Montes Claros.
 - **Drenagem urbana:** SIG para o plano de macrodrenagem da cidade.
 - **Atlas Hidrográfico de Montes Claros:** coautor e organizador.

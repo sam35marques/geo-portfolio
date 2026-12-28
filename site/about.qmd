@@ -6,7 +6,7 @@ I am a geographer and GIS analyst in Montes Claros, in the north of Minas Gerais
 
 ## What I have worked on
 
-- **Multipurpose technical cadastre of Montes Claros:** I coordinated teams of 25 to 35 people who built and checked the city's spatial database.
+- **Multipurpose technical cadastre of Montes Claros:** I coordinated a team of 25 to 35 people that built and checked the city's spatial database.
 - **Land regularization (REURB):** GIS work for the city government (Prefeitura de Montes Claros).
 - **Urban drainage:** GIS for the city's macro-drainage plan.
 - **Atlas Hidrográfico de Montes Claros:** co-author and organiser of the city's hydrographic atlas.

@@ -15,7 +15,7 @@
 )
 
 = Resumo
-Geógrafo com mais de oito anos de experiência em geoprocessamento e sensoriamento remoto, do processamento de imagens de satélite à entrega de mapas, pareceres e relatórios técnicos. Atuo em classificação de uso e cobertura da terra, detecção de mudanças em séries temporais, modelagem preditiva e monitoramento ambiental, com foco no Cerrado e na Caatinga. Coordenei equipe de até 35 pessoas, com orientação de profissionais juniores e controle de qualidade de dados geográficos. Sou mestre e doutorando em Geografia pela Unimontes.
+Geógrafo com mais de oito anos de experiência em geoprocessamento e sensoriamento remoto, do processamento de imagens de satélite à entrega de mapas, pareceres e relatórios técnicos. Atuo em classificação de uso e cobertura da terra, detecção de mudanças em séries temporais, modelagem preditiva e monitoramento ambiental, com foco no Cerrado e na Caatinga. Coordenei equipe de 25 a 35 pessoas, com orientação de profissionais juniores e controle de qualidade de dados geográficos. Sou mestre e doutorando em Geografia pela Unimontes.
 
 = Competências técnicas
 - *Sensoriamento remoto:* processamento e classificação de imagens Landsat e Sentinel-2; índices espectrais; temperatura de superfície, evapotranspiração e modelos digitais de elevação
@@ -36,7 +36,7 @@ _Assessor Sênior em SIG e Administração Fundiária · Coordenador de SIG em R
 
 == FADENOR / Laboratório de Geoprocessamento da Unimontes
 _Coordenador de Projeto de SIG · Analista de SIG_
-- Coordenação de equipe multidisciplinar de até 35 colaboradores e bolsistas na construção da base cadastral georreferenciada de Montes Claros (Cadastro Técnico Multifinalitário)
+- Coordenação de equipe multidisciplinar de 25 a 35 colaboradores e bolsistas na construção da base cadastral georreferenciada de Montes Claros (Cadastro Técnico Multifinalitário)
 - Rotinas de organização, validação e controle de qualidade dos dados, com metas e cronogramas de entrega
 - Orientação técnica de profissionais juniores e bolsistas e revisão dos produtos da equipe
 - Supervisão e validação do SIG do Plano de Macrodrenagem: modelos digitais de elevação, rede de drenagem e áreas sujeitas a inundação
@@ -53,7 +53,7 @@ _Coordenador de Projeto de SIG · Analista de SIG_
 
 = Formação acadêmica
 - *Doutorado em Geografia*, Unimontes, 2025 – em andamento
-- *Mestrado em Geografia*, Unimontes, 2023 – 2025
+- *Mestrado em Geografia*, Unimontes, 2023 – 2025 (bolsa FAPEMIG)
 - *Licenciatura em Geografia*, Unimontes, 2018 – 2022
 - *Técnico em Informática* (Pronatec), 2013 – 2014
 
