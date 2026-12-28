@@ -25,6 +25,7 @@ import numpy as np
 from matplotlib.patches import Circle, FancyBboxPatch, Rectangle, Wedge
 from matplotlib.patches import Polygon as MplPolygon
 
+from geoportfolio import i18n
 from geoportfolio.carto import DPI, OKABE_ITO, wrap
 
 DASH = {
@@ -102,7 +103,7 @@ class Dashboard:
         return y - _lines_height(t.count("\n") + 1, size, spacing) - 0.01
 
     def title(self, x, y, text, sub=None, size=25, width=0.185):
-        f = self.fig
+        f, text = self.fig, i18n.tr(text)   # traduz antes de contar as linhas
         f.text(x, y, text, fontsize=size, color=DASH["ink"], va="top", weight="semibold", linespacing=1.1)
         y -= _lines_height(text.count("\n") + 1, size, 1.18) + 0.014
         if sub:
@@ -184,11 +185,12 @@ class Dashboard:
         """Salva PNG (1600 × 900 px, marcado com 300 dpi) e SVG."""
         from PIL import Image
 
-        stem = Path(stem)
+        stem = i18n.localized(stem)
         stem.parent.mkdir(parents=True, exist_ok=True)
         png, svg = stem.with_suffix(".png"), stem.with_suffix(".svg")
         self.fig.savefig(png, dpi=100, facecolor=DASH["bg"])
-        self.fig.savefig(svg, facecolor=DASH["bg"])
+        if i18n.LANG == "en":      # a versão traduzida só é usada no site
+            self.fig.savefig(svg, facecolor=DASH["bg"])
         # mesmos pixels; só a marcação de resolução muda (para impressão)
         with Image.open(png) as im:
             im.load()

@@ -12,7 +12,6 @@ Rodar da raiz do repositório:
     python projects/02-seismicity-montes-claros/scripts/08_hero_map.py
 """
 
-import textwrap
 from types import SimpleNamespace
 
 import geopandas as gpd
@@ -21,6 +20,7 @@ import pandas as pd
 import yaml
 from matplotlib.patches import Rectangle
 
+from geoportfolio import i18n
 from geoportfolio.carto import OKABE_ITO
 from geoportfolio.dashboard import DASH, H, W, Dashboard, callout, fmt_int, north, scalebar, soft_shadow
 from geoportfolio.exposure import read_open_buildings_csv
@@ -106,6 +106,8 @@ def draw_map(ax, L, card=(2900, 820), b_dx=3100) -> None:
     ax.axis("off")
     (mx0, mx1), (my0, my1) = ax.get_xlim(), ax.get_ylim()
     w, h = card
+    if i18n.LANG == "pt":
+        w *= 1.12                 # "detonações" ocupa mais espaço que "blasts"
     # posições escolhidas para as hastes não passarem por cima de sismos naturais
     b_x = L.hulls.geometry["B"].centroid.x + b_dx if b_dx else mx1 - w / 2 - 60
     for name, (bx, by) in {"A": (mx1 - w / 2 - 60, my1 - h / 2 - 150), "B": (b_x, my0 + h / 2 + 40)}.items():
@@ -128,7 +130,7 @@ def legend_rows(fig, x, y, step, size=9.5, dx=0.020, box=(0.018, 0.018), wrap=99
         else:
             fig.add_artist(plt.Line2D([x], [y], marker=kind, color=colour, ms=7 if kind == "s" else 7.5,
                                       mec="white", mew=0.6, ls="none", zorder=4))
-        fig.text(x + dx, y, textwrap.fill(label, wrap), fontsize=size, color=DASH["ink2"], va="center", zorder=4)
+        fig.text(x + dx, y, i18n.fill(label, wrap), fontsize=size, color=DASH["ink2"], va="center", zorder=4)
         y -= step
     return y
 

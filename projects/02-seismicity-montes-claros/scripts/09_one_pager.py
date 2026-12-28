@@ -12,7 +12,6 @@ Rodar da raiz do repositório (depois de 08_hero_map.py):
 """
 
 import importlib.util
-import textwrap
 from pathlib import Path
 
 import geopandas as gpd
@@ -21,6 +20,7 @@ import pandas as pd
 from matplotlib.patches import FancyBboxPatch
 
 from geoportfolio import dashboard as dash
+from geoportfolio import i18n
 from geoportfolio.carto import OKABE_ITO
 from geoportfolio.io import load_config
 
@@ -56,7 +56,7 @@ def main() -> None:
     fig.text(0.06, 0.962, "PROJECT 02 · SEISMICITY · MONTES CLAROS, MINAS GERAIS, BRAZIL", fontsize=7.5, color=INK2,
              weight="bold")
     fig.text(0.06, 0.940, "Quarry blasts next to the city", fontsize=21, color=INK, va="top", weight="semibold")
-    fig.text(0.06, 0.902, textwrap.fill(
+    fig.text(0.06, 0.902, i18n.fill(
         f"Of the {fmt(n_city)} seismic events published for Montes Claros in 2014–2026, {fmt(b.events)} are quarry "
         f"blasts. Those located in 2022 form two clusters at the city's edge.", 92),
         fontsize=10, color=INK2, va="top", linespacing=1.4)
@@ -85,7 +85,7 @@ def main() -> None:
         card(fig, x, 0.245, 0.30, 0.13)
         fig.text(x + 0.02, 0.355, val, fontsize=24, color=INK, family=dash.FONT_LIGHT, va="top")
         fig.text(x + 0.02, 0.310, lab, fontsize=8.8, color=INK, weight="semibold", va="top")
-        fig.text(x + 0.02, 0.290, textwrap.fill(note, 42), fontsize=7.3, color=INK2, va="top", linespacing=1.3)
+        fig.text(x + 0.02, 0.290, i18n.fill(note, 42), fontsize=7.3, color=INK2, va="top", linespacing=1.3)
 
     # --- método e limites ---
     card(fig, 0.04, 0.075, 0.92, 0.152)
@@ -97,7 +97,7 @@ def main() -> None:
         "concessions.",
         f"4. Google Open Buildings v3 (confidence ≥ {px['confidence_main']}) counted by distance to the cluster edge."]),
         fontsize=8.2, color=INK2, va="top", linespacing=1.55)
-    fig.text(0.06, 0.120, textwrap.fill(
+    fig.text(0.06, 0.120, i18n.fill(
         "Seismic, mining and building data are public. Limits: proximity only; no vibration, damage or risk was measured. Blasts have coordinates only for "
         "January–August 2022. Natural events keep the class published by NES. Building counts change with the "
         "detection confidence.", 125), fontsize=7.5, color=MUTED, va="top", linespacing=1.4)
@@ -108,8 +108,8 @@ def main() -> None:
     fig.text(0.06, 0.014, "Samuel Marques · 2026 · Text and figures CC BY 4.0 · Code MIT · Data: NES/Unimontes seismic "
              "bulletins, ANM SIGMINE, Google Open Buildings, Leite (2006)", fontsize=6.3, color=MUTED)
 
-    fig.savefig(hero.OUT / "one-pager.pdf", facecolor=dash.DASH["bg"], dpi=200)
-    fig.savefig(hero.OUT / "one-pager.png", dpi=150, facecolor=dash.DASH["bg"])
+    fig.savefig(i18n.localized(hero.OUT / "one-pager.pdf"), facecolor=dash.DASH["bg"], dpi=200)
+    fig.savefig(i18n.localized(hero.OUT / "one-pager.png"), dpi=150, facecolor=dash.DASH["bg"])
     plt.close(fig)
     print("one-pager:", hero.OUT / "one-pager.pdf")
 

@@ -3,7 +3,8 @@
 O GitHub Actions renderiza só a pasta site/, então as figuras e o one-pager
 precisam estar dentro dela. Nenhum dado bruto é copiado.
 
-Rodar da raiz do repositório (depois dos passos 3, 7, 8 e 9):
+Rodar da raiz do repositório (depois dos passos 3, 7, 8 e 9, em inglês e com
+GEOPORTFOLIO_LANG=pt; ver src/geoportfolio/i18n.py):
     python projects/02-seismicity-montes-claros/scripts/10_site_assets.py
 """
 
@@ -24,5 +25,7 @@ FILES = [
 if __name__ == "__main__":
     DEST.mkdir(parents=True, exist_ok=True)
     for rel in FILES:
-        shutil.copy2(PROJECT_DIR / rel, DEST / Path(rel).name)
-        print("copied:", Path(rel).name)
+        en = PROJECT_DIR / rel
+        for src in (en, en.with_name(f"{en.stem}_pt{en.suffix}")):   # inglês e português
+            shutil.copy2(src, DEST / src.name)
+            print("copied:", src.name)

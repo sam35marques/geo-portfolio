@@ -29,6 +29,7 @@ from rasterio.features import geometry_mask, shapes
 from shapely.geometry import shape
 
 from geoportfolio import carto
+from geoportfolio.i18n import LANG, localized, tr
 from geoportfolio.io import has_layer, load_aoi, load_config, read_sgb_sectors
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
@@ -70,7 +71,7 @@ def main(city: str) -> None:
               "Data: IBGE Census 2022 · Google Open Buildings v3 · Copernicus GLO-30 · "
               "Kontur Population (CC BY 4.0) · " + ("SGB/CPRM 2012 · " if has_sgb12 else "")
               + ("IBGE BC250 2023 · " if "hydrography" in cfg else "") + "Map: Samuel Marques")
-    folium.TileLayer("OpenStreetMap", attr=attrib, name="Basemap", opacity=0.45, control=False).add_to(m)
+    folium.TileLayer("OpenStreetMap", attr=tr(attrib), name="Basemap", opacity=0.45, control=False).add_to(m)
 
     # --- Exposed residents --------------------------------------------------------
     bins = [0, 1, 51, 201, 501, 1001, 1e9]
@@ -86,8 +87,9 @@ def main(city: str) -> None:
     aliases = ["H3 cell", "Exposed residents (any hazard)", "Share of residents exposed (%)",
                f"…in flood-prone lowlands (HAND ≤ {h_main} m)", f"…on slopes ≥ {s_thr}%",
                "Residents (Census 2022, dasymetric)", "Kontur Population 2023", "Buildings (confidence ≥ 0.75)"]
+    aliases = [tr(a) for a in aliases]
     folium.GeoJson(
-        hexes[fields + ["geometry"]], name="Exposed residents per hexagon",
+        hexes[fields + ["geometry"]], name=tr("Exposed residents per hexagon"),
         style_function=lambda f: {"fillColor": color_exposed(f["properties"]["pop_exposed_any"]),
                                   "color": "white", "weight": 0.6, "fillOpacity": 0.8},
         highlight_function=lambda f: {"weight": 2, "color": "#222222"},
@@ -96,24 +98,25 @@ def main(city: str) -> None:
 
     # --- Kontur − Census ----------------------------------------------------------
     div = cm.LinearColormap([to_hex(x) for x in plt.get_cmap(carto.DIVERGING)(np.linspace(0.1, 0.9, 5))],
-                            vmin=-2000, vmax=2000, caption="Kontur − Census (residents per hexagon)")
+                            vmin=-2000, vmax=2000, caption=tr("Kontur − Census (residents per hexagon)"))
     folium.GeoJson(
         hexes[["h3", "pop_kontur", "pop_census", "diff_kontur_minus_census", "geometry"]],
-        name="Kontur − Census per hexagon", show=False,
+        name=tr("Kontur − Census per hexagon"), show=False,
         style_function=lambda f: {"fillColor": div(np.clip(f["properties"]["diff_kontur_minus_census"], -2000, 2000)),
                                   "color": "white", "weight": 0.6, "fillOpacity": 0.8},
         tooltip=folium.GeoJsonTooltip(fields=["h3", "pop_kontur", "pop_census", "diff_kontur_minus_census"],
-                                      aliases=["H3 cell", "Kontur 2023", "Census 2022 (dasymetric)", "Kontur − Census"],
+                                      aliases=[tr(a) for a in ("H3 cell", "Kontur 2023", "Census 2022 (dasymetric)",
+                                                                  "Kontur − Census")],
                                       localize=True),
     ).add_to(m)
 
     # --- HAND e declividade ----------------------------------------------------------
     hand = raster_to_polygons(I / f"hand_glo30_acc{acc_main:g}km2.tif", lambda a: a <= h_main, poly)
-    folium.GeoJson(hand, name=f"Flood-prone lowlands (HAND ≤ {h_main} m)", show=False,
+    folium.GeoJson(hand, name=tr(f"Flood-prone lowlands (HAND ≤ {h_main} m)"), show=False,
                    style_function=lambda f: {"fillColor": carto.OKABE_ITO["blue"], "color": carto.OKABE_ITO["blue"],
                                              "weight": 0.3, "fillOpacity": 0.45}).add_to(m)
     steep = raster_to_polygons(I / "slope_pct_glo30.tif", lambda a: a >= s_thr, poly, simplify_m=10)
-    folium.GeoJson(steep, name=f"Slopes ≥ {s_thr}%", show=False,
+    folium.GeoJson(steep, name=tr(f"Slopes ≥ {s_thr}%"), show=False,
                    style_function=lambda f: {"fillColor": carto.OKABE_ITO["vermillion"], "color": carto.OKABE_ITO["vermillion"],
                                              "weight": 0.3, "fillOpacity": 0.55}).add_to(m)
 
@@ -122,10 +125,10 @@ def main(city: str) -> None:
     if "hydrography" in cfg and hydro_f.exists():
         hy = cfg["hydrography"]
         wb = gpd.read_file(hydro_f, layer="waterbodies").to_crs(4326)
-        wb = wb[wb["nome"].isin(hy["waterbody_labels"])].assign(label=lambda d: d["nome"].map(hy["waterbody_labels"]))
+        wb = wb[wb["nome"].isin(hy["waterbody_labels"])].assign(label=lambda d: d["nome"].map(hy["waterbody_labels"]).map(tr))
         rv = gpd.read_file(hydro_f, layer="rivers").to_crs(4326)
-        rv = rv[rv["nome"].isin(hy["river_labels"])].assign(label=lambda d: d["nome"].map(hy["river_labels"]))
-        grp = folium.FeatureGroup(name="Named rivers and reservoir (IBGE BC250)", show=True)
+        rv = rv[rv["nome"].isin(hy["river_labels"])].assign(label=lambda d: d["nome"].map(hy["river_labels"]).map(tr))
+        grp = folium.FeatureGroup(name=tr("Named rivers and reservoir (IBGE BC250)"), show=True)
         folium.GeoJson(wb[["label", "geometry"]], style_function=lambda f: {
             "fillColor": "#CFE3F7", "color": "#2b7bba", "weight": 1, "fillOpacity": 0.7},
             tooltip=folium.GeoJsonTooltip(fields=["label"], labels=False)).add_to(grp)
@@ -138,10 +141,10 @@ def main(city: str) -> None:
     if has_sgb12:   # só para cidades com setores do SGB no YAML
         sect = read_sgb_sectors(cfg, 4326)
         sect = sect[["NUM_SETOR", "LOCAL", "TIPOLOGIA", "GRAU_RISCO", "geometry"]]
-        folium.GeoJson(sect, name="SGB 2012 risk sectors",
+        folium.GeoJson(sect, name=tr("SGB 2012 risk sectors"),
                        style_function=lambda f: {"fillColor": "none", "color": carto.OKABE_ITO["vermillion"], "weight": 2},
                        tooltip=folium.GeoJsonTooltip(fields=["NUM_SETOR", "LOCAL", "TIPOLOGIA", "GRAU_RISCO"],
-                                                     aliases=["Sector", "Place", "Process", "Risk level"])).add_to(m)
+                                                     aliases=[tr(a) for a in ("Sector", "Place", "Process", "Risk level")])).add_to(m)
 
     # --- legenda e créditos ----------------------------------------------------------
     # Legenda e controles compactos: o mapa é embutido num quadro (iframe) no site,
@@ -149,20 +152,20 @@ def main(city: str) -> None:
     # a lista de camadas fica fechada num ícone (abre ao passar o mouse ou tocar).
     # Legenda horizontal (uma faixa de cores com rótulos embaixo), no canto inferior
     # direito, que fica livre porque a cidade está à esquerda do centro.
-    labels = ["0", "1–50", "51–200", "201–500", "501–1k", ">1k"]
+    labels = [tr(x) for x in ("0", "1–50", "51–200", "201–500", "501–1k", ">1k")]
     items = "".join(f'<div style="text-align:center;width:42px;white-space:nowrap"><div style="background:{c};height:9px;'
                     f'border:1px solid #ccc"></div>{l}</div>' for c, l in zip(cols, labels))
     legend = (f'<details open class="p01-legend" style="position:fixed;bottom:30px;right:10px;z-index:9999;'
               f'background:rgba(255,255,255,.92);padding:4px 7px;font:10px sans-serif;line-height:1.3;'
               f'border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.3)">'
-              f'<summary style="cursor:pointer;font-weight:bold;font-size:11px">Exposed residents per hexagon'
+              f'<summary style="cursor:pointer;font-weight:bold;font-size:11px">{tr("Exposed residents per hexagon")}'
               f'</summary><div style="display:flex;gap:1px;margin-top:3px">{items}</div>'
-              f'<div style="margin-top:3px;color:#666">HAND: terrain susceptibility, not a flood model</div>'
+              f'<div style="margin-top:3px;color:#666">{tr("HAND: terrain susceptibility, not a flood model")}</div>'
               f'</details>')
     m.get_root().html.add_child(folium.Element(legend))
     title = ('<div class="p01-title" style="position:fixed;top:10px;left:50px;z-index:9999;'
              'background:rgba(255,255,255,.92);padding:4px 8px;font:12px sans-serif;border-radius:4px;'
-             'box-shadow:0 1px 4px rgba(0,0,0,.3)"><b>Hazard exposure in ' + cfg["city"]["name"] + '</b> · H3 r8</div>')
+             'box-shadow:0 1px 4px rgba(0,0,0,.3)"><b>' + tr("Hazard exposure in " + cfg["city"]["name"]) + '</b> · H3 r8</div>')
     m.get_root().html.add_child(folium.Element(title))
     m.get_root().html.add_child(folium.Element(
         "<style>.leaflet-control-attribution{font-size:9px}"
@@ -176,9 +179,12 @@ def main(city: str) -> None:
     b = hexes.total_bounds
     m.fit_bounds([[b[1], b[0]], [b[3], b[2]]], padding=(10, 10))
 
-    out = out_dir / "web" / "exposure_map.html"
+    out = localized(out_dir / "web" / "exposure_map.html")
     out.parent.mkdir(parents=True, exist_ok=True)
     m.save(out)
+    if LANG != "en":           # idioma declarado no HTML
+        html = out.read_text(encoding="utf-8").replace("<html>", '<html lang="pt-BR">', 1)
+        out.write_text(html, encoding="utf-8")
     print(f"-> {out} ({out.stat().st_size / 1e6:.1f} MB) | HAND polígonos: {len(hand)} | declividade: {len(steep)}")
 
 

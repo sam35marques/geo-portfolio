@@ -24,6 +24,8 @@ import numpy as np
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib_scalebar.scalebar import ScaleBar
 
+from geoportfolio import i18n
+
 # --- Tamanhos-padrão (pixels) e resolução ------------------------------------
 DPI = 300
 HERO_PX = (1600, 900)
@@ -95,7 +97,7 @@ def wrap(text: str, width_px: float, fontsize: float) -> str:
     import textwrap
 
     avg_char_px = fontsize * DPI / 72 * 0.46   # largura média de um caractere
-    return textwrap.fill(text, width=max(int(width_px / avg_char_px), 10))
+    return textwrap.fill(i18n.tr(text), width=max(int(width_px / avg_char_px), 10))
 
 
 def _header(fig, title: str, subtitle: str, w: int, h: int, title_fs: float, sub_fs: float) -> float:
@@ -288,7 +290,9 @@ def finish_map(fig, ax, source: str, crs_label: str, note: str = "",
 
 def save_figure(fig, stem: str | Path, formats: tuple[str, ...] = ("png", "svg")) -> list[Path]:
     """Salva em PNG (300 dpi) e SVG com o mesmo nome-base. Retorna os caminhos."""
-    stem = Path(stem)
+    stem = i18n.localized(stem)
+    if i18n.LANG != "en":
+        formats = ("png",)      # a versão traduzida só é usada no site
     stem.parent.mkdir(parents=True, exist_ok=True)
     paths = []
     for fmt in formats:

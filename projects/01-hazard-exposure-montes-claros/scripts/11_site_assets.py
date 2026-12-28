@@ -4,7 +4,8 @@ O GitHub Actions renderiza só a pasta site/, então as figuras, o mapa web e o
 one-pager precisam estar dentro dela. Só PNG, HTML e PDF já publicados no
 repositório (nenhuma geometria restrita, nenhum dado bruto).
 
-Rodar da raiz do repositório (depois de 08, 09 e 10):
+Rodar da raiz do repositório (depois de 08, 09 e 10, em inglês e com
+GEOPORTFOLIO_LANG=pt; ver src/geoportfolio/i18n.py):
     python projects/01-hazard-exposure-montes-claros/scripts/11_site_assets.py
 """
 
@@ -35,12 +36,13 @@ def main(city: str) -> None:
     dest = REPO / "site" / "projects" / cfg["project"]["site_slug"]
     dest.mkdir(parents=True, exist_ok=True)
     for rel in FILES:
-        src = out.parent / rel.format(city=city)
-        if not src.exists():
-            print("skipped (not produced for this city):", src.name)
-            continue
-        shutil.copy2(src, dest / src.name)
-        print("copied:", src.name)
+        en = out.parent / rel.format(city=city)
+        for src in (en, en.with_name(f"{en.stem}_pt{en.suffix}")):   # inglês e português
+            if not src.exists():
+                print("skipped (not produced for this city):", src.name)
+                continue
+            shutil.copy2(src, dest / src.name)
+            print("copied:", src.name)
 
 
 if __name__ == "__main__":

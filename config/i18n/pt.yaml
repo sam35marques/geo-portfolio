@@ -1,0 +1,331 @@
+# Textos em português dos mapas, gráficos, PDFs e mapas interativos.
+# Usado por src/geoportfolio/i18n.py quando GEOPORTFOLIO_LANG=pt.
+#
+# chave: frase em inglês escrita pelo script, com cada número trocado por "#"
+# valor: tradução; #1, #2... = 1º, 2º número da frase (o número sempre vem do script)
+# Vocabulário: hazard = perigo; susceptibility = suscetibilidade; exposure = exposição.
+
+# --- nomes próprios e termos que não mudam ---------------------------------------
+_same:
+  - Minas Gerais
+  - Montes Claros
+  - Janaúba
+  - github.com/sam35marques/geo-portfolio
+  - Santo Inacio
+  - Maracanã
+  - Morada do Parque
+  - Major Prates
+  - Delfino
+  - Vila Guilhermina
+  - Centro
+  - Ibituruna
+  - São José
+  - Santa Rita
+  - Todos os Santos
+  - Carmelo
+  - Renascença
+  - Santos Reis
+  - Independência
+  - Planalto
+  - Vilage do Lago
+  - Distrito Industrial
+  - Vila Oliveira
+  - Magnitude
+  - KONTUR · IBGE
+  - COPERNICUS GLO-30
+
+# --- cabeçalhos, unidades e rótulos comuns ------------------------------------------
+"# km²": "#1 km²"
+"# km": "#1 km"
+"Samuel Marques · #": "Samuel Marques · #1"
+"Project # · open, reproducible geospatial portfolio": "Projeto #1 · portfólio geoespacial aberto e reproduzível"
+"Project #b · open, reproducible geospatial portfolio": "Projeto #1b · portfólio geoespacial aberto e reproduzível"
+MONTES CLAROS · MINAS GERAIS · BRAZIL: MONTES CLAROS · MINAS GERAIS · BRASIL
+JANAÚBA · MINAS GERAIS · BRAZIL: JANAÚBA · MINAS GERAIS · BRASIL
+"CENSUS #": "CENSO #1"
+"CENSUS # · OPEN BUILDINGS": "CENSO #1 · OPEN BUILDINGS"
+"SGB/CPRM #": "SGB/CPRM #1"
+Legend: Legenda
+Data: Dados
+Method: Método
+Why it matters: Por que importa
+BRAZIL: BRASIL
+Atlantic Ocean: "Oceano\nAtlântico"
+Pacific Ocean: "Oceano\nPacífico"
+"Geodetic longitude [degree]": "Longitude geodésica [grau]"
+"Geodetic latitude [degree]": "Latitude geodésica [grau]"
+"Easting [metre]": "Leste [metro]"
+"Northing [metre]": "Norte [metro]"
+municipality: município
+streams: córregos
+planning regions: reg. de planejamento
+urban perimeter: perímetro urbano
+urban area: área urbana
+none: nenhum
+both: ambos
+
+# --- P01: localização ------------------------------------------------------------------
+Study area · Montes Claros, Brazil: Área de estudo · Montes Claros, Brasil
+Study area · Janaúba, Brazil: Área de estudo · Janaúba, Brasil
+"Where is Montes Claros?": "Onde fica\nMontes Claros?"
+"Where is Janaúba?": "Onde fica\nJanaúba?"
+"Project # studies the urban perimeter of Montes Claros, in the north of Minas Gerais state, south-eastern Brazil.": "O Projeto #1 estuda o perímetro urbano de Montes Claros, no norte de Minas Gerais, Sudeste do Brasil."
+"Project #b studies the urban area of Janaúba, in the north of Minas Gerais state, south-eastern Brazil.": "O Projeto #1b estuda a área urbana de Janaúba, no norte de Minas Gerais, Sudeste do Brasil."
+Residents of the municipality: Moradores do município
+Municipality area: Área do município
+Urban perimeter (study area): Perímetro urbano (área de estudo)
+Urban area (study area): Área urbana (área de estudo)
+Planning Regions: Regiões de Planejamento
+H3 r8 hexagons (reporting units): Hexágonos H3 r8 (unidades)
+residents inside the urban perimeter; the ring shows their share of the municipality: moradores no perímetro urbano; o anel mostra a parcela deles no município
+residents inside the urban area; the ring shows their share of the municipality: moradores na área urbana; o anel mostra a parcela deles no município
+a) South America: a) América do Sul
+b) Municipality and urban perimeter: b) Município e perímetro urbano
+b) Municipality and urban area: b) Município e área urbana
+"c) Urban perimeter: # Planning Regions": "c) Perímetro urbano: #1 Regiões de Planejamento"
+c) Urban area and streams: c) Área urbana e córregos
+Brazil (states): Brasil (estados)
+Minas Gerais / urban perimeter: Minas Gerais / perímetro urbano
+Minas Gerais / urban area: Minas Gerais / área urbana
+streams (Atlas Hidrográfico): córregos (Atlas Hidrográfico)
+"streams (derived, ≥ # km²)": "córregos (derivados, ≥ #1 km²)"
+named river (IBGE BC250): rio com nome (IBGE BC250)
+reservoir (IBGE BC250): represa (IBGE BC250)
+Gorutuba River: Rio Gorutuba
+Bico da Pedra Reservoir: "Represa\nBico da Pedra"
+About the study area: Sobre a área de estudo
+"The urban perimeter covers # km² of a # km² municipality and holds #% of its residents. It is divided into # Planning Regions, the units used here to report results. Centre: #° S, #° W.": "O perímetro urbano ocupa #1 km² de um município de #2 km² e reúne #3% dos moradores. É dividido em #4 Regiões de Planejamento, as unidades usadas aqui para apresentar os resultados. Centro: #5°\u00a0S, #6°\u00a0O."
+"The urban area covers # km² of a # km² municipality and holds #% of its residents. It is the union of the Census # urban tracts of the district seat; results are reported per H3 hexagon. Centre: #° S, #° W.": "A área urbana ocupa #1 km² de um município de #2 km² e reúne #3% dos moradores. É a união dos setores urbanos do Censo #4 no distrito-sede; os resultados são apresentados por hexágono H3. Centro: #5°\u00a0S, #6°\u00a0O."
+"Natural Earth (countries) · IBGE state and municipal boundaries · IBGE Census # · Planning Regions: Leite (#), Decree #/#, Master Plan LC #/#. Maps b–c: SIRGAS # / UTM 23S.": "Natural Earth (países) · limites estaduais e municipais do IBGE · Censo IBGE #1 · Regiões de Planejamento: Leite (#2), Decreto #3/#4, Plano Diretor LC #5/#6. Mapas b–c: SIRGAS #7 / UTM 23S."
+"Natural Earth (countries) · IBGE state and municipal boundaries · IBGE Census # · Streams derived from Copernicus GLO-30. Named rivers and reservoir: IBGE BC250 # (#:#). Maps b–c: SIRGAS # / UTM 23S.": "Natural Earth (países) · limites estaduais e municipais do IBGE · Censo IBGE #1 · Córregos derivados do Copernicus GLO-30. Rio com nome e represa: IBGE BC250 #2 (#3:#4). Mapas b–c: SIRGAS #5 / UTM 23S."
+"Data: Natural Earth · IBGE · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#) · Planning Regions (Leite #; Decree #/#)": "Dados: Natural Earth · IBGE · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#1) · Regiões de Planejamento (Leite #2; Decreto #3/#4)"
+"Data: Natural Earth · IBGE · Copernicus GLO-30 · IBGE Census # urban tracts": "Dados: Natural Earth · IBGE · Copernicus GLO-30 · setores urbanos do Censo IBGE #1"
+
+# --- P01: mapa principal ---------------------------------------------------------------
+Hazard exposure · Montes Claros, Brazil: Exposição a perigos · Montes Claros, Brasil
+Hazard exposure · Janaúba, Brazil: Exposição a perigos · Janaúba, Brasil
+Who lives in hazard-prone areas: "Quem mora em\náreas de perigo"
+Residents of the urban perimeter in buildings on steep slopes, flood-prone lowlands or mapped risk sectors.: Moradores do perímetro urbano em edificações em encostas íngremes, baixadas suscetíveis a inundação ou setores de risco mapeados.
+Residents of the urban area in buildings on steep slopes or flood-prone lowlands.: Moradores da área urbana em edificações em encostas íngremes ou em baixadas suscetíveis a inundação.
+Residents exposed: Moradores expostos
+"Flood-prone lowlands (HAND ≤ # m)": "Baixadas inundáveis (HAND ≤ #1 m)"
+"Slopes ≥ #%": "Encostas ≥ #1%"
+"SGB # risk sectors": "Setores de risco SGB #1"
+Buildings exposed (any hazard): Edificações expostas (total)
+"residents in the urban perimeter (Census #); the ring shows the share exposed": "moradores no perímetro urbano (Censo #1); o anel mostra a parcela exposta"
+"residents in the urban area (Census #); the ring shows the share exposed": "moradores na área urbana (Censo #1); o anel mostra a parcela exposta"
+Kontur Population vs Census, per hexagon: Kontur Population × Censo, por hexágono
+"total +#%": "total +#1%"
+"# exposed": "#1 expostos"
+"Hexagon ##": "Hexágono ##1"
+Exposed residents per hexagon: Moradores expostos por hexágono
+"H3 resolution # ≈ # km² per hexagon": "H3 resolução #1\n≈ #2 km² por hexágono"
+"#% of exposed residents live in flood-prone lowlands along the stream valleys. Exposure concentrates in Maracanã, Renascença and Major Prates: first candidates for drainage works, early warning and land-use control.": "#1% dos moradores expostos vivem em baixadas inundáveis nos vales dos córregos. A exposição se concentra em Maracanã, Renascença e Major Prates: primeiros candidatos a obras de drenagem, alerta e controle do uso do solo."
+"#% of exposed residents live in flood-prone lowlands. The three hexagons marked on the map hold #% of them: first candidates for drainage works, early warning and land-use control.": "#1% dos moradores expostos vivem em baixadas inundáveis. Os três hexágonos marcados no mapa reúnem #2% deles: primeiros candidatos a obras de drenagem, alerta e controle do uso do solo."
+"Census # residents spread over Google Open Buildings footprints (dasymetric). Hazards: slope ≥ #% and HAND ≤ # m (Copernicus GLO-30, # m); SGB/CPRM # sectors. SIRGAS # / UTM 23S.": "Moradores do Censo #1 distribuídos nas edificações do Google Open Buildings (dasimétrico). Perigos: declividade ≥ #2% e HAND ≤ #3 m (Copernicus GLO-30, #4 m); setores SGB/CPRM #5. SIRGAS #6 / UTM 23S."
+"Census # residents spread over Google Open Buildings footprints (dasymetric). Hazards: slope ≥ #% and HAND ≤ # m (Copernicus GLO-30, # m). SIRGAS # / UTM 23S.": "Moradores do Censo #1 distribuídos nas edificações do Google Open Buildings (dasimétrico). Perigos: declividade ≥ #2% e HAND ≤ #3 m (Copernicus GLO-30, #4 m). SIRGAS #5 / UTM 23S."
+"Flood-prone = terrain susceptibility, not a flood model. Range across thresholds: #–#.": "Inundável = suscetibilidade do terreno, não é modelo de inundação. Faixa entre os limiares: #1–#2."
+"Data: IBGE Census # · Google Open Buildings v3 · SGB/CPRM # · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#) · Planning Regions (Leite #; Decree #/#)": "Dados: Censo IBGE #1 · Google Open Buildings v3 · SGB/CPRM #2 · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#3) · Regiões de Planejamento (Leite #4; Decreto #5/#6)"
+"Data: IBGE Census # · Google Open Buildings v3 · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#) · Planning Regions (Leite #; Decree #/#)": "Dados: Censo IBGE #1 · Google Open Buildings v3 · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#2) · Regiões de Planejamento (Leite #3; Decreto #4/#5)"
+"Data: IBGE Census # · Google Open Buildings v3 · Copernicus GLO-30 · IBGE Census # urban tracts": "Dados: Censo IBGE #1 · Google Open Buildings v3 · Copernicus GLO-30 · setores urbanos do Censo IBGE #2"
+
+# --- P01: declividade --------------------------------------------------------------------
+Steep slopes · Montes Claros, Brazil: Encostas íngremes · Montes Claros, Brasil
+Steep slopes · Janaúba, Brazil: Encostas íngremes · Janaúba, Brasil
+Steep slopes: Encostas íngremes
+"Terrain slope inside the urban perimeter, from a # m elevation model.": "Declividade do terreno no perímetro urbano, a partir de um modelo de elevação de #1 m."
+"Terrain slope inside the urban area, from a # m elevation model.": "Declividade do terreno na área urbana, a partir de um modelo de elevação de #1 m."
+"Area with slope ≥ #%": "Área com declividade ≥ #1%"
+"Residents on slopes ≥ #%": "Moradores em encostas ≥ #1%"
+"Buildings on slopes ≥ #%": "Edificações em encostas ≥ #1%"
+Median slope in the perimeter: Declividade mediana no perímetro
+Median slope in the urban area: Declividade mediana na área urbana
+"of the perimeter area has slope ≥ #%": "da área do perímetro tem declividade ≥ #1%"
+"of the urban area area has slope ≥ #%": "da área urbana tem declividade ≥ #1%"
+Slope (%) · EMBRAPA classes: Declividade (%) · classes EMBRAPA
+"> # very steep": "> #1 escarpado"
+"#–# steep": "#1–#2 montanhoso"
+"#–# strong": "#1–#2 forte ondulado"
+"#–# moderate": "#1–#2 ondulado"
+"#–# gentle": "#1–#2 suave ondulado"
+"#–# flat": "#1–#2 plano"
+"Brazilian federal law #/# restricts urban subdivision on slopes of #% or more. Steep land is concentrated on the western ridge; only # residents live on it, but the # m model hides short, steep cuts inside the city.": "A Lei Federal #1/#2 restringe o parcelamento urbano em encostas de #3% ou mais. O terreno íngreme se concentra na serra a oeste; só #4 moradores vivem nele, mas o modelo de #5 m esconde cortes curtos e íngremes dentro da cidade."
+"Brazilian federal law #/# restricts urban subdivision on slopes of #% or more. Steep land is limited to the hills on the south-eastern edge of the urban area; no detected building stands on it, but the # m model hides short, steep cuts inside the city.": "A Lei Federal #1/#2 restringe o parcelamento urbano em encostas de #3% ou mais. O terreno íngreme se limita aos morros na borda sudeste da área urbana; nenhuma edificação detectada fica nele, mas o modelo de #4 m esconde cortes curtos e íngremes dentro da cidade."
+"Slope from Copernicus GLO-30 (# m surface model) with Horn's #×# method, reprojected to SIRGAS # / UTM 23S. Exposure: building representative point on a cell ≥ #%.": "Declividade do Copernicus GLO-30 (modelo de superfície de #1 m) pelo método de Horn #2×#3, reprojetada para SIRGAS #4 / UTM 23S. Exposição: ponto da edificação em célula ≥ #5%."
+"A # m model smooths short slopes: the steep area is likely underestimated.": "Um modelo de #1 m suaviza encostas curtas: a área íngreme deve estar subestimada."
+
+# --- P01: HAND ------------------------------------------------------------------------------
+Flood-prone lowlands · Montes Claros, Brazil: Baixadas suscetíveis a inundação · Montes Claros, Brasil
+Flood-prone lowlands · Janaúba, Brazil: Baixadas suscetíveis a inundação · Janaúba, Brasil
+Flood-prone lowlands: "Baixadas\ninundáveis"
+"Height above the nearest drainage (HAND): land a few metres above a stream is susceptible to flooding.": "Altura acima da drenagem mais próxima (HAND): terrenos poucos metros acima de um córrego são suscetíveis a inundação."
+"Area with HAND ≤ # m": "Área com HAND ≤ #1 m"
+"Residents with HAND ≤ # m": "Moradores com HAND ≤ #1 m"
+"Buildings with HAND ≤ # m": "Edificações com HAND ≤ #1 m"
+"Residents, range for HAND #–# m": "Moradores, faixa para HAND #1–#2 m"
+"of the perimeter area has HAND ≤ # m": "da área do perímetro tem HAND ≤ #1 m"
+"of the urban area area has HAND ≤ # m": "da área urbana tem HAND ≤ #1 m"
+HAND (m above drainage): HAND (m acima da drenagem)
+"main threshold: HAND ≤ # m streams: drainage ≥ # km²": "limiar principal: HAND ≤ #1 m\ncórregos: drenagem ≥ #2 km²"
+"Flood-prone lowlands hold # residents, almost all of the exposure found in this study. They follow the stream valleys that cross the city.": "As baixadas inundáveis reúnem #1 moradores, quase toda a exposição encontrada neste estudo. Elas seguem os vales dos córregos que cruzam a cidade."
+"Copernicus GLO-30 conditioned (fill pits, depressions, flats), D8 flow, streams where drainage area ≥ # km² (checked against the Atlas streams), HAND with pysheds. Threshold h = # m fixed before validation.": "Copernicus GLO-30 condicionado (depressões e áreas planas), fluxo D8, córregos onde a área de drenagem ≥ #1 km² (conferidos com os do Atlas), HAND com pysheds. Limiar h = #2 m fixado antes da validação."
+"Copernicus GLO-30 conditioned (fill pits, depressions, flats), D8 flow, streams where drainage area ≥ # km², HAND with pysheds. Threshold h = # m fixed before validation.": "Copernicus GLO-30 condicionado (depressões e áreas planas), fluxo D8, córregos onde a área de drenagem ≥ #1 km², HAND com pysheds. Limiar h = #2 m fixado antes da validação."
+"Terrain susceptibility, not a modelled flood extent. Headwaters < # km² are missed.": "Suscetibilidade do terreno, não é mancha de inundação modelada. Cabeceiras < #1 km² ficam de fora."
+
+# --- P01: HAND x SGB --------------------------------------------------------------------------
+Agreement check · Montes Claros, Brazil: Concordância entre mapas · Montes Claros, Brasil
+HAND vs the official chart: "HAND × carta\noficial"
+"Flood-prone lowlands (HAND ≤ # m) compared with the SGB # susceptibility chart. Agreement check, not validation.": "Baixadas inundáveis (HAND ≤ #1 m) comparadas com a carta de suscetibilidade SGB #2. É concordância, não validação."
+"of SGB 'high' zones captured": "das zonas SGB 'alta' captadas"
+"of SGB 'high + medium' captured": "de SGB 'alta + média' captada"
+"of HAND area inside SGB 'high + medium'": "da área HAND dentro de SGB 'alta + média'"
+"Residents: SGB high + medium vs HAND": "Moradores: SGB alta + média × HAND"
+"# vs #": "#1 × #2"
+Inside the urban perimeter: No perímetro urbano
+"HAND ≤ # m only": "só HAND ≤ #1 m"
+"SGB # high + medium only": "só SGB #1 alta + média"
+"Both layers use height above drainage, so this is agreement, not validation. The free # m model finds most official zones but draws them wider, and misses small headwaters.": "As duas camadas usam a altura acima da drenagem; por isso é concordância, não validação. O modelo gratuito de #1 m encontra a maior parte das zonas oficiais, mas as desenha mais largas e perde pequenas cabeceiras."
+"HAND ≤ # m (GLO-30, drainage ≥ # km²) vs SGB/CPRM # inundation classes 'high' (≤ # m) and 'medium' (#–# m), built from a # m terrain model and field checks. # m cells inside the perimeter.": "HAND ≤ #1 m (GLO-30, drenagem ≥ #2 km²) × classes de inundação SGB/CPRM #3 'alta' (≤ #4 m) e 'média' (#5–#6 m), feitas com modelo de terreno de #7 m e campo. Células de #8 m no perímetro."
+"Data: SGB/CPRM # susceptibility chart and # risk sectors · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#) · Planning Regions (Leite #; Decree #/#)": "Dados: carta de suscetibilidade SGB/CPRM #1 e setores de risco #2 · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#3) · Regiões de Planejamento (Leite #4; Decreto #5/#6)"
+
+# --- P01: Kontur --------------------------------------------------------------------------------
+Kontur Population check · Montes Claros, Brazil: Conferência da Kontur Population · Montes Claros, Brasil
+Kontur Population check · Janaúba, Brazil: Conferência da Kontur Population · Janaúba, Brasil
+"Kontur Population vs Census #": "Kontur Population\n× Censo #1"
+"Population per H3 hexagon (resolution #): Kontur # release against the # Census spread over buildings.": "População por hexágono H3 (resolução #1): versão #2 da Kontur e Censo #3 distribuído nas edificações."
+Correlation per hexagon: Correlação por hexágono
+"Census # (dasymetric)": "Censo #1 (dasimétrico)"
+"Kontur Population #-11-01": "Kontur Population 01/11/#1"
+Median |difference| per hexagon: Mediana da |diferença| por hexágono
+Kontur − Census (residents): Kontur − Censo (moradores)
+"# to #": "#1 a #2"
+"−# to #": "−#1 a #2"
+"−# to −#": "−#1 a −#2"
+purple = Kontur higher · orange = Kontur lower: roxo = Kontur maior · laranja = Kontur menor
+Per hexagon: Por hexágono
+"Kontur #": "Kontur #1"
+"# hexagons with centre in the perimeter. Census # residents spread over Google Open Buildings (confidence ≥ #), summed per H3 r8 cell; Kontur Population Brazil, release #-11-01 (CC BY #).": "#1 hexágonos com centro no perímetro. Moradores do Censo #2 distribuídos no Google Open Buildings (confiança ≥ #3), somados por célula H3 r8; Kontur Population Brasil, versão de 01/11/#4 (CC BY 4.0)."
+"# hexagons with centre in the urban area. Census # residents spread over Google Open Buildings (confidence ≥ #), summed per H3 r8 cell; Kontur Population Brazil, release #-11-01 (CC BY #).": "#1 hexágonos com centro na área urbana. Moradores do Censo #2 distribuídos no Google Open Buildings (confiança ≥ #3), somados por célula H3 r8; Kontur Population Brasil, versão de 01/11/#4 (CC BY 4.0)."
+"Data: Kontur Population (HDX, CC BY #) · IBGE Census # · Google Open Buildings v3 · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#) · Planning Regions (Leite #; Decree #/#)": "Dados: Kontur Population (HDX, CC BY 4.0) · Censo IBGE #2 · Google Open Buildings v3 · Copernicus GLO-30 · Atlas Hidrográfico de Montes Claros (#3) · Regiões de Planejamento (Leite #4; Decreto #5/#6)"
+"Data: Kontur Population (HDX, CC BY #) · IBGE Census # · Google Open Buildings v3 · Copernicus GLO-30 · IBGE Census # urban tracts": "Dados: Kontur Population (HDX, CC BY 4.0) · Censo IBGE #2 · Google Open Buildings v3 · Copernicus GLO-30 · setores urbanos do Censo IBGE #3"
+
+# --- P01: mapa interativo ---------------------------------------------------------------------------
+"© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors · Data: IBGE Census # · Google Open Buildings v3 · Copernicus GLO-30 · Kontur Population (CC BY #) · SGB/CPRM # · Map: Samuel Marques": "© colaboradores do <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> · Dados: Censo IBGE #1 · Google Open Buildings v3 · Copernicus GLO-30 · Kontur Population (CC BY 4.0) · SGB/CPRM #3 · Mapa: Samuel Marques"
+"© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors · Data: IBGE Census # · Google Open Buildings v3 · Copernicus GLO-30 · Kontur Population (CC BY #) · IBGE BC250 # · Map: Samuel Marques": "© colaboradores do <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> · Dados: Censo IBGE #1 · Google Open Buildings v3 · Copernicus GLO-30 · Kontur Population (CC BY 4.0) · IBGE BC250 #3 · Mapa: Samuel Marques"
+H3 cell: Célula H3
+Exposed residents (any hazard): Moradores expostos (qualquer perigo)
+Share of residents exposed (%): Parcela de moradores expostos (%)
+"…in flood-prone lowlands (HAND ≤ # m)": "…em baixadas inundáveis (HAND ≤ #1 m)"
+"…on slopes ≥ #%": "…em encostas ≥ #1%"
+"Residents (Census #, dasymetric)": "Moradores (Censo #1, dasimétrico)"
+"Kontur Population #": "Kontur Population #1"
+"Buildings (confidence ≥ #)": "Edificações (confiança ≥ #1)"
+Kontur − Census (residents per hexagon): Kontur − Censo (moradores por hexágono)
+Kontur − Census per hexagon: Kontur − Censo por hexágono
+Kontur − Census: Kontur − Censo
+Sector: Setor
+Place: Local
+Process: Processo
+Risk level: Grau de risco
+"HAND: terrain susceptibility, not a flood model": "HAND: suscetibilidade do terreno, não é modelo de inundação"
+Hazard exposure in Montes Claros: Exposição a perigos em Montes Claros
+Hazard exposure in Janaúba: Exposição a perigos em Janaúba
+Named rivers and reservoir (IBGE BC250): Rio com nome e represa (IBGE BC250)
+"#–#k": "#1–#2 mil"
+">#k": ">#1 mil"
+
+# --- P01: one-pager -----------------------------------------------------------------------------------
+"PROJECT # · HAZARD EXPOSURE · MONTES CLAROS, MINAS GERAIS, BRAZIL": "PROJETO #1 · EXPOSIÇÃO A PERIGOS · MONTES CLAROS, MINAS GERAIS, BRASIL"
+"PROJECT #B · HAZARD EXPOSURE · JANAÚBA, MINAS GERAIS, BRAZIL": "PROJETO #1B · EXPOSIÇÃO A PERIGOS · JANAÚBA, MINAS GERAIS, BRASIL"
+Who lives in hazard-prone areas?: Quem mora em áreas de perigo?
+"About # residents (#% of the urban population) live in buildings on flood-prone low ground, on slopes ≥ #% or in mapped risk sectors.": "Cerca de #1 moradores (#2% da população urbana) vivem em edificações em baixadas inundáveis, em encostas ≥ #3% ou em setores de risco mapeados."
+"About # residents (#% of the urban population) live in buildings on flood-prone low ground or on slopes ≥ #%.": "Cerca de #1 moradores (#2% da população urbana) vivem em edificações em baixadas inundáveis ou em encostas ≥ #3%."
+Exposed residents per H3 hexagon (r8): "Moradores expostos\npor hexágono H3 (r8)"
+"≈ # km² per hexagon SIRGAS # / UTM 23S": "≈ #1 km² por hexágono\nSIRGAS #2 / UTM 23S"
+residents exposed: moradores expostos
+"#% of # in the urban perimeter": "#1% de #2 no perímetro urbano"
+"#% of # in the urban area": "#1% de #2 na área urbana"
+of them on flood-prone low ground: deles em baixadas inundáveis
+"HAND ≤ # m above the nearest stream": "HAND ≤ #1 m acima do córrego mais próximo"
+"of SGB 'high' inundation zones": "das zonas de inundação 'alta' do SGB"
+covered by the HAND zone (agreement, not validation): cobertas pela zona HAND (concordância, não validação)
+Kontur Population vs Census: Kontur Population × Censo
+correlation of residents per H3 r8 hexagon (independent check): correlação de moradores por hexágono H3 r8 (conferência independente)
+"#. Copernicus GLO-30 (# m): slope (Horn) and HAND, with streams from a # km² contributing area. #. Census # residents spread over Google Open Buildings v3 footprints (dasymetric, by area). #. A building is exposed when its point falls in a hazard zone; totals by region and H3 r8 cell. #. Checked against SGB/CPRM # susceptibility and Kontur Population (r = #).": "#1. Copernicus GLO-30 (#2 m): declividade (Horn) e HAND, com córregos a partir de #3 km² de área de contribuição.\n#4. Moradores do Censo #5 distribuídos nas edificações do Google Open Buildings v3 (dasimétrico, por área).\n#6. A edificação é exposta quando seu ponto cai em uma zona de perigo; totais por região e célula H3 r8.\n#7. Conferido com a suscetibilidade SGB/CPRM #8 e com a Kontur Population (r = #9)."
+"#. Copernicus GLO-30 (# m): slope (Horn) and HAND, with streams from a # km² contributing area. #. Census # residents spread over Google Open Buildings v3 footprints (dasymetric, by area). #. A building is exposed when its point falls in a hazard zone; totals by H3 r8 cell. #. Checked against Kontur Population (r = #); no official susceptibility chart exists.": "#1. Copernicus GLO-30 (#2 m): declividade (Horn) e HAND, com córregos a partir de #3 km² de área de contribuição.\n#4. Moradores do Censo #5 distribuídos nas edificações do Google Open Buildings v3 (dasimétrico, por área).\n#6. A edificação é exposta quando seu ponto cai em uma zona de perigo; totais por célula H3 r8.\n#7. Conferido com a Kontur Population (r = #8); não existe carta oficial de suscetibilidade."
+"Limits: HAND is a terrain index, not a flood model. Residents on flood-prone ground range from # to # across HAND #–# m and streams #–# km². Exposure, not risk: no vulnerability component.": "Limites: o HAND é um índice do terreno, não um modelo de inundação. Os moradores em baixadas inundáveis variam de #1 a #2 com HAND de #3–#4 m e córregos de #5–#6 km². É exposição, não risco: não há componente de vulnerabilidade."
+"Full case study, code and data sources:": "Estudo completo, código e fontes de dados:"
+https://sam35marques.github.io/geo-portfolio/projects/hazard-exposure-montes-claros.html: https://sam35marques.github.io/geo-portfolio/pt/projects/hazard-exposure-montes-claros.html
+https://sam35marques.github.io/geo-portfolio/projects/hazard-exposure-janauba.html: https://sam35marques.github.io/geo-portfolio/pt/projects/hazard-exposure-janauba.html
+https://sam35marques.github.io/geo-portfolio/projects/seismicity-montes-claros.html: https://sam35marques.github.io/geo-portfolio/pt/projects/seismicity-montes-claros.html
+"Samuel Marques · # · Text and figures CC BY # · Code MIT · Data: IBGE, Google Open Buildings, Copernicus, SGB/CPRM, Kontur, Atlas Hidrográfico de Montes Claros": "Samuel Marques · #1 · Textos e figuras CC BY 4.0 · Código MIT · Dados: IBGE, Google Open Buildings, Copernicus, SGB/CPRM, Kontur, Atlas Hidrográfico de Montes Claros"
+"Samuel Marques · # · Text and figures CC BY # · Code MIT · Data: IBGE, Google Open Buildings, Copernicus, Kontur": "Samuel Marques · #1 · Textos e figuras CC BY 4.0 · Código MIT · Dados: IBGE, Google Open Buildings, Copernicus, Kontur"
+
+# --- P02: gráficos -----------------------------------------------------------------------------------------
+Blasts every year, few natural earthquakes in the city: Detonações todos os anos, poucos sismos naturais na cidade
+"Events per year in Montes Claros. Pale bars: incomplete record (stations off, or year not finished).": "Eventos por ano em Montes Claros. Barras claras: registro incompleto (estações desligadas ou ano em curso)."
+no data: "sem\ndados"
+Quarry blasts: Detonações em pedreiras
+Natural earthquakes: Sismos naturais
+"The two panels have different vertical scales. Pale years: station outages reported in the bulletins (#, #, #, #) and # up to October · Data: NES/Unimontes seismic bulletins, # to October # · Chart: Samuel Marques": "Os dois painéis têm escalas verticais diferentes. Anos claros: estações desligadas segundo os boletins (#1, #2, #3, #4) e #5 até outubro · Dados: boletins sísmicos do NES/Unimontes, #6 a outubro de #7 · Gráfico: Samuel Marques"
+"#% of quarry blasts fall at #:#–#:# or #:#–#:#": "#1% das detonações ocorrem entre #2h e #4h ou entre #6h e #8h"
+"Share of events by hour and weekday (% of each group, same colour scale). Blasts follow working hours; natural earthquakes occur at any time.": "Parcela dos eventos por hora e dia da semana (% de cada grupo, mesma escala de cor). As detonações seguem o horário de trabalho; os sismos naturais ocorrem a qualquer hora."
+Mon: Seg
+Tue: Ter
+Wed: Qua
+Thu: Qui
+Fri: Sex
+Sat: Sáb
+Sun: Dom
+"Quarry blasts, Montes Claros (#)": "Detonações em pedreiras, Montes Claros (#1)"
+"Natural earthquakes, Minas Gerais (#)": "Sismos naturais, Minas Gerais (#1)"
+"% of events in the group": "% dos eventos do grupo"
+"Times as published. Natural events with an uncertain time basis are left out · Data: NES/Unimontes seismic bulletins, # to October # · Chart: Samuel Marques": "Horários como publicados. Sismos naturais com base horária incerta ficam de fora · Dados: boletins sísmicos do NES/Unimontes, #1 a outubro de #2 · Gráfico: Samuel Marques"
+"Published blast magnitudes drop between # and #": "Magnitudes publicadas das detonações caem entre #1 e #2"
+Each dot is one blast in Montes Claros; the box is the middle half of the year and the line is the median. The cause of the step is not stated in the bulletins.: Cada ponto é uma detonação em Montes Claros; a caixa é a metade central do ano e a linha é a mediana. A causa da queda não é informada nos boletins.
+Median: Mediana
+"One # blast published with magnitude # (probable typing error) is left out of the chart · Data: NES/Unimontes seismic bulletins, # to October # · Chart: Samuel Marques": "Uma detonação de #1 publicada com magnitude #2 (provável erro de digitação) fica fora do gráfico · Dados: boletins sísmicos do NES/Unimontes, #3 a outubro de #4 · Gráfico: Samuel Marques"
+
+# --- P02: mapa principal ---------------------------------------------------------------------------------------
+SEISMICITY · MONTES CLAROS, BRAZIL: SISMICIDADE · MONTES CLAROS, BRASIL
+"Project # · Quarry blasts and natural earthquakes, #–#": "Projeto #1 · Detonações em pedreiras e sismos naturais, #2–#3"
+NES/UNIMONTES BULLETINS: BOLETINS DO NES/UNIMONTES
+Proximity, not damage or risk: Proximidade, não dano nem risco
+Quarry blasts next to the city: Detonações ao lado da cidade
+"Most seismic events recorded in Montes Claros are quarry blasts. Those located in # form two clusters at the city's edge.": "A maioria dos eventos sísmicos registrados em Montes Claros são detonações em pedreiras. As localizadas em #1 formam dois grupos na borda da cidade."
+"Buildings within # km": "Edificações a até #1 km"
+"OPEN BUILDINGS V3 · FROM THE # CLUSTERS": "OPEN BUILDINGS V3 · DOS GRUPOS DE #1"
+"within # km": "a até #1 km"
+buildings: edificações
+"blasts recorded, #–#": "detonações registradas, #1–#2"
+in five hours: em cinco horas
+"of the day: #:#–#:# and #:#–#:#": "do dia: #1h–#3h e #5h–#7h"
+"Cluster A, #": "Grupo A, #1"
+"Cluster B, #": "Grupo B, #1"
+"# blasts": "#1 detonações"
+"Located quarry blast (Jan–Aug #)": "Detonação localizada (jan–ago #1)"
+Natural earthquake, as classified by NES: Sismo natural, conforme classificação do NES
+Mining concession (ANM): Concessão de lavra (ANM)
+"Building up to # km": "Edificação a até #1 km"
+"Building #–# km": "Edificação a #1–#2 km"
+"# and # km from the clusters": "#1 e #2 km dos grupos"
+Urban perimeter: Perímetro urbano
+How it was made: Como foi feito
+"Events read from # public NES/Unimontes bulletins (PDF). Blasts with coordinates grouped with DBSCAN (# m, # events). Distances run from the cluster edge to each building centre.": "Eventos lidos de #1 boletins públicos do NES/Unimontes (PDF). Detonações com coordenadas agrupadas com DBSCAN (#2 m, #3 eventos). Distâncias da borda do grupo ao centro de cada edificação."
+Read with care: Leia com cuidado
+"Blasts have coordinates only for January–August #. The map shows # of the city's # natural events; many epicentres are rounded to about # km. Building counts change with the detection confidence (# here). No vibration or damage was measured.": "As detonações só têm coordenadas de janeiro a agosto de #1. O mapa mostra #2 dos #3 sismos naturais da cidade; muitos epicentros são arredondados a cerca de #4 km. As contagens mudam com a confiança da detecção (aqui, #5). Não foram medidos vibração nem danos."
+"Data: NES/Unimontes seismic bulletins #–# · Google Open Buildings v3 · ANM SIGMINE (#-12-23) · Planning Regions (Leite #; Decree #/#) · CRS: SIRGAS # / UTM 23S (EPSG:#)": "Dados: boletins sísmicos do NES/Unimontes #1–#2 · Google Open Buildings v3 · ANM SIGMINE (23/12/#3) · Regiões de Planejamento (Leite #4; Decreto #5/#6) · SRC: SIRGAS #7 / UTM 23S (EPSG:#8)"
+
+# --- P02: one-pager ------------------------------------------------------------------------------------------------
+"PROJECT # · SEISMICITY · MONTES CLAROS, MINAS GERAIS, BRAZIL": "PROJETO #1 · SISMICIDADE · MONTES CLAROS, MINAS GERAIS, BRASIL"
+"Of the # seismic events published for Montes Claros in #–#, # are quarry blasts. Those located in # form two clusters at the city's edge.": "Dos #1 eventos sísmicos publicados para Montes Claros em #2–#3, #4 são detonações em pedreiras. As localizadas em #5 formam dois grupos na borda da cidade."
+"SIRGAS # / UTM 23S": "SIRGAS #1 / UTM 23S"
+quarry blasts recorded: detonações registradas
+"of # events published for the city, #–# (no # data)": "de #1 eventos publicados para a cidade, #2–#3 (sem dados de #4)"
+of blasts in five hours of the day: das detonações em cinco horas do dia
+"#:#–#:# and #:#–#:#; #% if spread evenly": "#1h–#3h e #5h–#7h; seriam #9% se fossem uniformes"
+"buildings within # km": "edificações a até #1 km"
+"of the # blast clusters; # within # km and # within # km": "dos grupos de #1; #2 a até #3 km e #4 a até #5 km"
+"#. Event tables read from # public NES/Unimontes PDF bulletins and checked against their printed counts. #. Monthly and annual editions merged into one catalogue; doubtful records flagged, not deleted. #. Located blasts grouped with DBSCAN (# m, # events) and compared with ANM mining concessions. #. Google Open Buildings v3 (confidence ≥ #) counted by distance to the cluster edge.": "#1. Tabelas de eventos lidas de #2 boletins públicos do NES/Unimontes (PDF) e conferidas com os totais impressos.\n#3. Edições mensais e anuais reunidas em um só catálogo; registros duvidosos marcados, não apagados.\n#4. Detonações localizadas agrupadas com DBSCAN (#5 m, #6 eventos) e comparadas com concessões de lavra da ANM.\n#7. Google Open Buildings v3 (confiança ≥ #8) contado pela distância à borda do grupo."
+"Seismic, mining and building data are public. Limits: proximity only; no vibration, damage or risk was measured. Blasts have coordinates only for January–August #. Natural events keep the class published by NES. Building counts change with the detection confidence.": "Os dados sísmicos, de mineração e de edificações são públicos. Limites: só proximidade; não foram medidos vibração, dano nem risco. As detonações só têm coordenadas de janeiro a agosto de #1. Os sismos naturais mantêm a classe publicada pelo NES. As contagens mudam com a confiança da detecção."
+"Samuel Marques · # · Text and figures CC BY # · Code MIT · Data: NES/Unimontes seismic bulletins, ANM SIGMINE, Google Open Buildings, Leite (#)": "Samuel Marques · #1 · Textos e figuras CC BY 4.0 · Código MIT · Dados: boletins sísmicos do NES/Unimontes, ANM SIGMINE, Google Open Buildings, Leite (#3)"

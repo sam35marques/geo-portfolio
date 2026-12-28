@@ -13,7 +13,6 @@ Rodar da raiz do repositório (depois de 08_figures.py):
 """
 
 import argparse
-import textwrap
 import importlib.util
 from pathlib import Path
 
@@ -22,7 +21,7 @@ import numpy as np
 import pandas as pd
 from matplotlib.patches import FancyBboxPatch
 
-from geoportfolio import carto
+from geoportfolio import carto, i18n
 from geoportfolio import dashboard as dash
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -62,7 +61,7 @@ def main(city: str) -> None:
     fig.text(0.06, 0.940, "Who lives in hazard-prone areas?", fontsize=21, color=INK, family=F, va="top",
              weight="semibold")
     share = N["any"].population_pct
-    fig.text(0.06, 0.902, textwrap.fill(
+    fig.text(0.06, 0.902, i18n.fill(
         f"About {fmt(round(N['any'].population, -2))} residents ({share:.1f}% of the urban population) live in "
         f"buildings on flood-prone low ground" + (f", on slopes ≥ {N['s']}% or in mapped risk sectors." if has_sgb12
                                                   else f" or on slopes ≥ {N['s']}%."), 92),
@@ -126,7 +125,7 @@ def main(city: str) -> None:
         card(fig, x, 0.245, 0.30, 0.13)
         fig.text(x + 0.02, 0.355, val, fontsize=24, color=INK, family=dash.FONT_LIGHT, va="top")
         fig.text(x + 0.02, 0.310, lab, fontsize=8.8, color=INK, weight="semibold", family=F, va="top")
-        fig.text(x + 0.02, 0.290, textwrap.fill(note, 44), fontsize=7.3, color=INK2, family=F, va="top",
+        fig.text(x + 0.02, 0.290, i18n.fill(note, 44), fontsize=7.3, color=INK2, family=F, va="top",
                  linespacing=1.3)
 
     # --- método e limites ------------------------------------------------------
@@ -143,7 +142,7 @@ def main(city: str) -> None:
     ]
     fig.text(0.06, 0.190, "\n".join(steps), fontsize=8.2, color=INK2, family=F, va="top", linespacing=1.55)
     s = N["sens"]
-    fig.text(0.06, 0.120, textwrap.fill(
+    fig.text(0.06, 0.120, i18n.fill(
         f"Limits: HAND is a terrain index, not a flood model. Residents on flood-prone ground range from "
         f"{fmt(s.population.min())} to {fmt(s.population.max())} across HAND 1–5 m and streams 1–3 km². "
         "Exposure, not risk: no vulnerability component.", 120),
@@ -159,8 +158,8 @@ def main(city: str) -> None:
              fontsize=6.3, color=MUTED, family=F)
 
     OUT.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUT / "one-pager.pdf", facecolor=dash.DASH["bg"])
-    fig.savefig(OUT / "one-pager.png", dpi=150, facecolor=dash.DASH["bg"])
+    fig.savefig(i18n.localized(OUT / "one-pager.pdf"), facecolor=dash.DASH["bg"])
+    fig.savefig(i18n.localized(OUT / "one-pager.png"), dpi=150, facecolor=dash.DASH["bg"])
     plt.close(fig)
     print("one-pager:", OUT / "one-pager.pdf", OUT / "one-pager.png")
 
