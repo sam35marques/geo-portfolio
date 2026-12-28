@@ -1,0 +1,8 @@
+# Vale para todas as páginas de projeto desta pasta:
+# clicar em uma imagem abre a imagem ampliada (recurso "lightbox" do Quarto).
+format:
+  html:
+    lightbox:
+      match: auto
+      effect: fade
+      loop: false

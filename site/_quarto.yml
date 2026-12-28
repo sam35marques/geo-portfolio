@@ -33,4 +33,5 @@ format:
     theme: cosmo
     toc: false
     lang: en
+    css: styles.css
     include-after-body: lang-switch.html

@@ -1,0 +1,2 @@
+/* Imagens que abrem ampliadas ao clicar (lightbox; ver projects/_metadata.yml) */
+a.lightbox img { cursor: zoom-in; }
