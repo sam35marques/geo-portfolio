@@ -16,6 +16,11 @@ Before modelling, each project also records its **analysis frame**: question, un
 
 ---
 
+## 2026-12-28 — Public CV in two languages  [site]
+- Decision: the site offers a two-page CV in English and in Portuguese, built with Typst (included in Quarto) from `cv/cv_en.typ` and `cv/cv_pt.typ`. The PDFs are in `site/cv/`.
+- Decision (author): roles and functions are listed without employment dates. Contact is by LinkedIn; no phone or email.
+- Consequence: a change in one language must be made in the other, and the PDFs rebuilt (commands in `cv/template.typ`).
+
 ## 2026-12-28 — Portuguese version of the site, maps and PDFs  [site]
 - Decision (author): the site has an EN | PT button. Pages, static maps, charts, web maps and one-page PDFs exist in both languages. The GitHub READMEs stay in English. English is still the default.
 - How: the same scripts draw both versions. With `GEOPORTFOLIO_LANG=pt`, `src/geoportfolio/i18n.py` looks up each sentence in `config/i18n/pt.yaml` and writes files with the suffix `_pt`. Portuguese pages are in `site/pt/`, with the same file names as the English ones.

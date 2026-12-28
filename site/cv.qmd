@@ -17,4 +17,7 @@ I live in Montes Claros, Brazil (UTC−3), and I am available for remote work.
 
 ## CV
 
-The PDF version will be added here soon. Until then, [About](about.qmd) gives a short summary of my experience, and [Projects](projects.qmd) shows my work.
+[Download the CV (PDF, 2 pages)](cv/samuel-marques-cv-en.pdf){.btn .btn-primary}
+[Portuguese version](cv/samuel-marques-cv-pt.pdf){.btn .btn-outline-primary}
+
+[About](about.qmd) gives a short summary of my experience, and [Projects](projects.qmd) shows my work.

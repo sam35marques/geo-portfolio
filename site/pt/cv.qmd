@@ -17,4 +17,7 @@ Moro em Montes Claros, MG (UTC−3), e estou disponível para trabalho remoto.
 
 ## Currículo
 
-A versão em PDF será incluída aqui em breve. Enquanto isso, a página [Sobre](about.qmd) resume minha experiência e a página [Projetos](projects.qmd) mostra meu trabalho.
+[Baixar o currículo (PDF, 2 páginas)](../cv/samuel-marques-cv-pt.pdf){.btn .btn-primary}
+[Versão em inglês](../cv/samuel-marques-cv-en.pdf){.btn .btn-outline-primary}
+
+A página [Sobre](about.qmd) resume minha experiência e a página [Projetos](projects.qmd) mostra meu trabalho.

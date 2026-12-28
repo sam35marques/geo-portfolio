@@ -7,6 +7,7 @@ project:
   resources:                       # arquivos em português ligados a partir de pt/
     - "projects/*/one-pager_pt.pdf"
     - "projects/*/exposure_map_pt.html"
+    - "cv/*.pdf"                   # gerados de cv/*.typ, na raiz do repositório
 
 website:
   title: "Samuel Marques · Geospatial portfolio"
