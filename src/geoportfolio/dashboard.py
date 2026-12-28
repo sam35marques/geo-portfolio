@@ -139,6 +139,12 @@ class Dashboard:
             for cx in (0.37, 0.63):
                 ax.add_patch(Circle((cx, 0.62), 0.09, fc=c, ec="none"))
                 ax.add_patch(Wedge((cx, 0.28), 0.16, 0, 180, fc=c, ec="none"))
+        elif kind == "house":     # edificação
+            ax.add_patch(MplPolygon([[0.22, 0.48], [0.5, 0.76], [0.78, 0.48], [0.7, 0.48], [0.7, 0.25], [0.3, 0.25],
+                                     [0.3, 0.48]], closed=True, fc="none", ec=c, lw=lw, joinstyle="round"))
+        elif kind == "wave":      # sismograma
+            ax.plot([0.18, 0.34, 0.42, 0.52, 0.61, 0.68, 0.82], [0.5, 0.5, 0.72, 0.24, 0.62, 0.5, 0.5], color=c,
+                    lw=lw, solid_joinstyle="round", solid_capstyle="round")
         elif kind == "hex":       # hexágono H3
             ang = np.radians(np.arange(6) * 60 + 30)
             ax.add_patch(MplPolygon(np.c_[0.5 + 0.27 * np.cos(ang), 0.5 + 0.27 * np.sin(ang)], closed=True,
