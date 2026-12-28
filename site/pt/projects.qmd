@@ -1,0 +1,9 @@
+---
+title: "Projetos"
+---
+
+1. **[Exposição a perigos em Montes Claros](projects/hazard-exposure-montes-claros.qmd)**: cerca de 25.800 moradores vivem em edificações em baixadas suscetíveis a inundação ou em encostas íngremes. HAND, declividade, população dasimétrica no Open Buildings e comparação da Kontur Population com o Censo 2022 em células H3. *Publicado.*
+   - **[O mesmo estudo em Janaúba](projects/hazard-exposure-janauba.qmd)**: cerca de 13.400 moradores (22,3%) vivem em baixadas suscetíveis a inundação ao longo do Rio Gorutuba. Mesmo código, nova configuração de cidade. *Publicado.*
+2. **[Sismicidade em Montes Claros, 2014–2026](projects/seismicity-montes-claros.qmd)**: 1.662 dos 1.706 eventos publicados são detonações em pedreiras, e cerca de 5.900 edificações ficam a até 2 km dos dois grupos de detonações. Eventos lidos de boletins públicos em PDF, agrupamento DBSCAN e Open Buildings. *Publicado.*
+3. **Cenários de expansão do eucalipto até 2052**: modelagem de mudanças no uso da terra com autômatos celulares e redes neurais. *Planejado.*
+4. **Exposição ao calor urbano em Montes Claros**: temperatura de superfície em células H3 e população. *Planejado.*

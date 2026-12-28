@@ -1,0 +1,15 @@
+---
+title: "Análise geoespacial de exposição a perigos e mudanças no uso da terra"
+---
+
+Sou geógrafo e analista de SIG em Montes Claros, Minas Gerais. Faço estudos de caso abertos e reproduzíveis em Python: exposição a perigos, sismicidade, população em grade H3, cenários de uso da terra e calor urbano.
+
+**Primeiro estudo de caso:** [Exposição a perigos em Montes Claros](projects/hazard-exposure-montes-claros.qmd). Cerca de 25.800 moradores vivem em edificações em baixadas suscetíveis a inundação ou em encostas íngremes.
+
+[![](../projects/hazard-exposure-montes-claros/hero_exposure_h3_pt.png){fig-alt="Mapa de exposição a perigos em Montes Claros"}](projects/hazard-exposure-montes-claros.qmd)
+
+**Segundo estudo de caso:** [Sismicidade em Montes Claros, 2014–2026](projects/seismicity-montes-claros.qmd). As detonações em pedreiras são 1.662 dos 1.706 eventos sísmicos publicados para a cidade.
+
+[![](../projects/seismicity-montes-claros/hero_blast_proximity_pt.png){fig-alt="Mapa dos grupos de detonações em pedreiras e das edificações próximas em Montes Claros"}](projects/seismicity-montes-claros.qmd)
+
+Outros estudos de caso estão em andamento. Veja [Projetos](projects.qmd).

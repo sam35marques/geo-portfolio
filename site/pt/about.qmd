@@ -1,0 +1,25 @@
+---
+title: "Sobre"
+---
+
+Sou geógrafo e analista de SIG em Montes Claros, no norte de Minas Gerais. Trabalho com dados espaciais há mais de oito anos, quase sempre em perguntas que as cidades precisam responder: de quem é a terra, por onde a água passa e como o uso da terra muda.
+
+## Onde atuei
+
+- **Cadastro Técnico Multifinalitário de Montes Claros:** coordenei equipes de 25 a 35 pessoas que montaram e conferiram a base espacial da cidade.
+- **Regularização fundiária (REURB):** trabalho de SIG para a Prefeitura de Montes Claros.
+- **Drenagem urbana:** SIG para o plano de macrodrenagem da cidade.
+- **Atlas Hidrográfico de Montes Claros:** coautor e organizador.
+
+## Pesquisa
+
+No mestrado em Geografia, modelei cenários de uso da terra com autômatos celulares e redes neurais (MOLUSCE). Hoje faço doutorado na Unimontes, a Universidade Estadual de Montes Claros.
+
+## Como trabalho
+
+Trabalho no QGIS e uso Python como analista (GeoPandas, Rasterio, Google Earth Engine, Folium). Não sou desenvolvedor de software. Estudei SQL e PostGIS, mas não os usei em produção.
+
+Os estudos deste site usam só dados abertos. Cada um informa suas fontes, seus limites e seu código, para que outras pessoas possam conferir ou repetir em outra cidade.
+
+[Ver os projetos](projects.qmd){.btn .btn-primary}
+[Currículo e contato](cv.qmd){.btn .btn-outline-primary}

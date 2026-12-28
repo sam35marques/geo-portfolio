@@ -1,0 +1,66 @@
+---
+title: "Sismicidade em Montes Claros, MG, 2014–2026"
+subtitle: "As detonações em pedreiras são 1.662 dos 1.706 eventos sísmicos publicados para a cidade. Cerca de 5.900 edificações ficam a até 2 km dos dois grupos de detonações localizados em 2022."
+description: "Eventos lidos de 63 boletins públicos do NES/Unimontes em PDF, com grupos de detonações, concessões de lavra, edificações próximas e o padrão de horários das detonações."
+image: ../../projects/seismicity-montes-claros/hero_blast_proximity_pt.png
+---
+
+![](../../projects/seismicity-montes-claros/hero_blast_proximity_pt.png){fig-alt="Mapa de dois grupos de detonações em pedreiras na borda de Montes Claros, com concessões de lavra, sismos naturais e edificações a até 1, 2 e 5 km"}
+
+[Estudo completo e código no GitHub (em inglês)](https://github.com/sam35marques/geo-portfolio/tree/main/projects/02-seismicity-montes-claros){.btn .btn-primary}
+[Resumo de uma página (PDF)](../../projects/seismicity-montes-claros/one-pager_pt.pdf){.btn .btn-outline-primary}
+[Boletins sísmicos (NES/Unimontes)](https://unimontes.br/projetos-e-servicos/nucleo-de-estudos-sismologicos-nes/){.btn .btn-outline-primary}
+
+## Problema
+
+Montes Claros tem sismos naturais e pedreiras ativas na borda da cidade. As estações sísmicas registram os dois. O Núcleo de Estudos Sismológicos da Unimontes (NES/Unimontes) publica cada evento em boletins em PDF, mas não como tabela de dados. Este estudo reúne os boletins em uma só tabela. Depois, pergunta quanto dessa atividade é detonação, quando ela ocorre e quantas edificações ficam perto.
+
+**Este estudo usa dados públicos.** Os eventos sísmicos vêm dos boletins da [página do NES/Unimontes](https://unimontes.br/projetos-e-servicos/nucleo-de-estudos-sismologicos-nes/), onde qualquer pessoa pode baixar os PDFs. Os dados de mineração e de edificações também são públicos.
+
+Este é um estudo de **proximidade**. Não mede vibração nem danos e não estima risco.
+
+## Método
+
+1. **Leitura dos boletins:** tabelas de eventos de 63 arquivos PDF, conferidas com as contagens impressas nos próprios boletins (125 de 126 conferências batem).
+2. **Um só catálogo:** edições mensais e anuais reunidas; coordenadas ausentes ficam vazias e registros duvidosos são marcados.
+3. **Grupos de detonações:** as 118 detonações com coordenadas são agrupadas com DBSCAN (200 m, no mínimo 5 eventos) e comparadas com as concessões de lavra da ANM.
+4. **Edificações próximas:** Google Open Buildings v3 (confiança ≥ 0,75) a até 1, 2 e 5 km da borda do grupo mais próximo.
+5. **Horários:** eventos por ano, hora e dia da semana.
+
+"Natural" e "detonação" são as classes publicadas pelo NES. Nenhum evento foi reclassificado.
+
+## Resultados
+
+| Distância da borda do grupo mais próximo | Edificações |
+|---|---:|
+| Até 1 km | 650 |
+| Até 2 km | 5.885 |
+| Até 5 km | 37.920 |
+
+Cada linha inclui a anterior. Todas as 118 detonações localizadas ficam dentro de concessões de lavra: 76 no grupo A, 40 no grupo B e duas em nenhum deles.
+
+**As detonações seguem o horário de trabalho.** 92,3% ocorrem entre 11:00 e 13:00 ou entre 15:00 e 18:00; seriam 20,8% se fossem uniformes ao longo do dia. Só uma detonação ocorreu em um domingo.
+
+![](../../projects/seismicity-montes-claros/blast_signature_pt.png){fig-alt="Mapas de calor por hora e dia da semana para detonações e sismos naturais"}
+
+![](../../projects/seismicity-montes-claros/events_by_year_pt.png){fig-alt="Detonações e sismos naturais por ano em Montes Claros"}
+
+**As magnitudes publicadas das detonações caem entre 2017 e 2019.** A mediana anual passa de 1,95–2,0 (2014–2016) para 1,3–1,4 (2019–2026). Os boletins não explicam a mudança; por isso, ela não deve ser lida como detonações menores.
+
+![](../../projects/seismicity-montes-claros/blast_magnitude_pt.png){fig-alt="Magnitudes publicadas das detonações por ano"}
+
+## Limitações
+
+- As detonações só têm coordenadas nos boletins de janeiro a agosto de 2022. Usar os grupos para outros anos supõe que as mesmas pedreiras continuaram ativas.
+- As contagens de edificações dependem da confiança da detecção: com ≥ 0,65, sobem para 1.011, 8.874 e 56.080 a 1, 2 e 5 km.
+- Os boletins não dizem se a posição das pedreiras foi usada para localizar as detonações. Por isso, a coincidência com as concessões de lavra não é prova independente.
+- Não há dados de 2018, e as estações ficaram desligadas, no todo ou em parte, em 2014, 2015, 2016 e 2019.
+- Muitos epicentros naturais são arredondados a cerca de 1 km.
+
+A lista completa, a tabela de dados, as licenças e os passos para reproduzir estão no [estudo de caso no GitHub (em inglês)](https://github.com/sam35marques/geo-portfolio/tree/main/projects/02-seismicity-montes-claros).
+
+## Créditos
+
+Dados sísmicos: Núcleo de Estudos Sismológicos da Unimontes (NES/Unimontes), *Boletim Sísmico*, 2014–2026, disponível na [página do NES](https://unimontes.br/projetos-e-servicos/nucleo-de-estudos-sismologicos-nes/). Mineração: ANM SIGMINE (acesso em 23/12/2026). Edificações: Google Open Buildings v3. Perímetro urbano: Regiões de Planejamento (Leite, 2006; Decreto 3.393/2016).
+
+Trabalho relacionado: Ferreira, Almeida e Ferreira (2020), [Identificação de áreas com risco sísmico em Montes Claros (MG) a partir de técnicas de geoprocessamento](https://revista.fct.unesp.br/index.php/geografiaematos/article/download/6966/pdf/29112), *Geografia em Atos*, 3(18), 157–180.

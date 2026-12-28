@@ -1,0 +1,62 @@
+<!-- Botão EN | PT: leva à mesma página no outro idioma e põe o menu e o rodapé no idioma da página.
+     As páginas em português ficam em pt/ com o mesmo nome das páginas em inglês.
+     Sem JavaScript, os itens "English" e "Português" do menu continuam funcionando. -->
+<style>
+  .lang-switch { display: inline-flex; margin: 0 .75rem; border: 1px solid #5B607A; border-radius: 6px; overflow: hidden; font-size: .85rem; order: 950; }   /* 950: logo antes da busca */
+  .lang-switch a { padding: .2rem .65rem; color: #1E2140; background: #fff; text-decoration: none; }
+  .lang-switch a:hover, .lang-switch a:focus-visible { background: #E3E6EE; }
+  .lang-switch a[aria-current] { background: #1E2140; color: #fff; font-weight: 600; }
+  /* celular: na linha do botão de menu, acima da lista aberta */
+  @media (max-width: 991.98px) { .lang-switch { order: 3; } }
+</style>
+<script>
+(function () {
+  var nav = document.querySelector(".navbar .navbar-container") || document.querySelector(".navbar > div");
+  if (!nav) return;
+  var isPt = document.documentElement.lang.toLowerCase().indexOf("pt") === 0;
+  // raiz do site: o link do título aponta para o index da raiz
+  var brand = document.querySelector(".navbar-brand");
+  var root = new URL(".", brand.href).href;
+  var page = location.href.split(/[?#]/)[0].replace(root, "").replace(/^pt\//, "");
+  if (page.indexOf("://") > -1) page = "";          // endereço inesperado: vai para a página inicial
+  var links = { en: root + (page || "index.html"), pt: root + "pt/" + (page || "index.html") };
+
+  // tira os dois itens de reserva do menu e cria o botão
+  document.querySelectorAll(".navbar-nav .nav-link").forEach(function (a) {
+    var t = a.textContent.trim();
+    if (t === "English" || t === "Português") a.closest("li").remove();
+  });
+  var box = document.createElement("div");
+  box.className = "lang-switch";
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", isPt ? "Idioma" : "Language");
+  [["en", "EN", "English"], ["pt", "PT", "Português"]].forEach(function (l) {
+    var a = document.createElement("a");
+    a.href = links[l[0]]; a.textContent = l[1]; a.title = l[2]; a.lang = l[0]; a.hreflang = l[0];
+    a.setAttribute("aria-label", l[2]);
+    if ((l[0] === "pt") === isPt) a.setAttribute("aria-current", "true");
+    box.appendChild(a);
+  });
+  nav.appendChild(box);
+  if (!isPt) return;
+
+  // páginas em português: menu, título e rodapé
+  var menu = { "Home": "Início", "Projects": "Projetos", "About": "Sobre", "CV & contact": "Currículo e contato" };
+  document.querySelectorAll(".navbar-nav .nav-link").forEach(function (a) {
+    var t = a.textContent.trim();
+    if (!menu[t]) return;
+    var file = a.href.replace(root, "").replace(/^\.\//, "") || "index.html";
+    a.href = root + "pt/" + file;
+    (a.querySelector(".menu-text") || a).textContent = menu[t];
+    // o Quarto marca a página atual pelo endereço em inglês; aqui, pelo em português
+    if (page === file || (!page && file === "index.html")) { a.classList.add("active"); a.setAttribute("aria-current", "page"); }
+  });
+  brand.href = root + "pt/index.html";
+  (brand.querySelector(".navbar-title") || brand).textContent = "Samuel Marques · Portfólio geoespacial";
+  document.title = document.title.replace("Geospatial portfolio", "Portfólio geoespacial");
+  document.addEventListener("DOMContentLoaded", function () {     // o rodapé vem depois deste script
+    var foot = document.querySelector(".nav-footer-center p") || document.querySelector(".nav-footer-center");
+    if (foot) foot.textContent = "Código: MIT · Textos e figuras: CC BY 4.0";
+  });
+})();
+</script>

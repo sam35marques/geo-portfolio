@@ -1,0 +1,20 @@
+---
+title: "Currículo e contato"
+---
+
+## Contato
+
+O melhor caminho é uma mensagem no LinkedIn.
+
+[LinkedIn](https://www.linkedin.com/in/samuel-marques-6b125a137){.btn .btn-primary}
+[GitHub](https://github.com/sam35marques){.btn .btn-outline-primary}
+[ORCID](https://orcid.org/0000-0002-0296-3164){.btn .btn-outline-primary}
+[Lattes](http://lattes.cnpq.br/1976930947988738){.btn .btn-outline-primary}
+
+A lista completa de publicações está no Lattes.
+
+Moro em Montes Claros, MG (UTC−3), e estou disponível para trabalho remoto.
+
+## Currículo
+
+A versão em PDF será incluída aqui em breve. Enquanto isso, a página [Sobre](about.qmd) resume minha experiência e a página [Projetos](projects.qmd) mostra meu trabalho.

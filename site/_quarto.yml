@@ -1,8 +1,12 @@
 # Site Quarto do portfólio. Pré-visualizar: quarto preview site
 # Gerar: quarto render site  (saída em site/_site, fora do Git)
+# Inglês na raiz; português em pt/, com os mesmos nomes de arquivo. O botão EN | PT está em lang-switch.html.
 project:
   type: website
   output-dir: _site
+  resources:                       # arquivos em português ligados a partir de pt/
+    - "projects/*/one-pager_pt.pdf"
+    - "projects/*/exposure_map_pt.html"
 
 website:
   title: "Samuel Marques · Geospatial portfolio"
@@ -15,7 +19,12 @@ website:
       - href: about.qmd
         text: About
       - href: cv.qmd
-        text: CV
+        text: "CV & contact"
+    right:                         # reserva sem JavaScript; lang-switch.html troca pelo botão
+      - href: index.qmd
+        text: English
+      - href: pt/index.qmd
+        text: Português
   page-footer:
     center: "Code: MIT · Text and figures: CC BY 4.0"
 
@@ -24,3 +33,4 @@ format:
     theme: cosmo
     toc: false
     lang: en
+    include-after-body: lang-switch.html

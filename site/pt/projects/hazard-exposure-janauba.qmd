@@ -1,0 +1,63 @@
+---
+title: "Exposição a perigos em Janaúba, MG"
+subtitle: "Cerca de 13.400 moradores (22,3% da população urbana) vivem em edificações em baixadas suscetíveis a inundação."
+description: "O estudo de exposição a perigos de Montes Claros aplicado a uma segunda cidade: HAND, declividade e população dasimétrica no Open Buildings, com conferência pela Kontur Population em células H3."
+image: ../../projects/hazard-exposure-janauba/hero_exposure_h3_pt.png
+---
+
+![](../../projects/hazard-exposure-janauba/hero_exposure_h3_pt.png){fig-alt="Painel com o mapa de moradores expostos por hexágono H3 em Janaúba"}
+
+[Estudo completo e código no GitHub (em inglês)](https://github.com/sam35marques/geo-portfolio/tree/main/projects/01b-hazard-exposure-janauba){.btn .btn-primary}
+[Resumo de uma página (PDF)](../../projects/hazard-exposure-janauba/one-pager_pt.pdf){.btn .btn-outline-primary}
+[Mapa interativo](../../projects/hazard-exposure-janauba/exposure_map_pt.html){.btn .btn-outline-primary}
+
+Este é o [estudo de Montes Claros](hazard-exposure-montes-claros.qmd) aplicado a uma segunda cidade, com o mesmo código e os mesmos parâmetros. Só muda o arquivo de configuração da cidade.
+
+## Problema
+
+Janaúba tem 70.699 habitantes (Censo 2022) e é a segunda cidade mais populosa do Semiárido Mineiro. O Rio Gorutuba, afluente do Verde Grande na bacia do São Francisco, cruza a área urbana; a montante, a represa Bico da Pedra regula sua vazão. A cidade é plana e não tem carta oficial de suscetibilidade nem mapa de setores de risco. Este estudo estima, só com dados abertos, quantas pessoas vivem em terrenos suscetíveis a inundação e onde.
+
+Este é um estudo de **exposição**: conta as pessoas em áreas sujeitas a perigos. Não inclui vulnerabilidade; por isso, não mede risco.
+
+![](../../projects/hazard-exposure-janauba/location_janauba_pt.png){fig-alt="Localização de Janaúba na América do Sul, no Brasil e em Minas Gerais"}
+
+## Método
+
+1. **Área de estudo:** setores urbanos do Censo 2022 no distrito-sede (37,9 km², 85,3% da população do município). Não há camada aberta de perímetro urbano.
+2. **Terreno:** Copernicus GLO-30 de 30 m, reprojetado para SIRGAS 2000 / UTM 23S. Declividade pelo método de Horn; íngreme significa ≥ 30%.
+3. **HAND:** os córregos começam com 2 km² de área de contribuição (como em Montes Claros). Suscetível a inundação significa HAND ≤ 3 m.
+4. **População:** moradores dos setores do Censo 2022 distribuídos nas edificações do Google Open Buildings v3 (confiança ≥ 0,75), pela área da edificação.
+5. **Exposição:** uma edificação está exposta quando seu ponto representativo cai em uma zona de perigo. Totais por célula H3 de resolução 8.
+6. **Conferência e sensibilidade:** comparação com a Kontur Population; novos cálculos com HAND de 1–5 m, córregos de 1–3 km², confiança das edificações de 0,65–0,75 e o FABDEM, modelo sem edificações e árvores.
+
+## Resultados
+
+| Zona de perigo (parâmetros principais) | Edificações | Moradores | Parcela dos moradores |
+|---|---:|---:|---:|
+| Suscetível a inundação (HAND ≤ 3 m, córregos ≥ 2 km²) | 6.886 | 13.417 | 22,26% |
+| Encosta íngreme (≥ 30%) | 0 | 0 | 0% |
+| Todas as edificações da área urbana | 32.311 | 60.284 | 100% |
+
+Toda a exposição está em baixadas suscetíveis a inundação: a zona HAND ≤ 3 m cobre 31,0% da área urbana. As três células H3 com mais moradores expostos reúnem 38% deles.
+
+![](../../projects/hazard-exposure-janauba/hand_flood_prone_pt.png){fig-alt="Áreas suscetíveis a inundação pelo HAND em Janaúba"}
+
+Em 41 células H3 r8 habitadas, a estimativa dasimétrica e a Kontur Population concordam, com r de Pearson = 0,959. O total da Kontur é 1,3% maior.
+
+![](../../projects/hazard-exposure-janauba/kontur_vs_census_pt.png){fig-alt="Kontur Population comparada com a estimativa baseada no Censo por célula H3"}
+
+![](../../projects/hazard-exposure-janauba/slope_steep_pt.png){fig-alt="Encostas íngremes em Janaúba"}
+
+## Limitações
+
+- Com córregos ≥ 2 km², os moradores em baixadas suscetíveis variam de 5.210 (HAND ≤ 1 m) a 22.217 (HAND ≤ 5 m). Com o FABDEM, a contagem para HAND ≤ 3 m é de 17.161.
+- Não há referência oficial para Janaúba. Por isso, a zona HAND não foi conferida com uma carta do SGB, e o limiar dos córregos veio de Montes Claros.
+- O HAND é um índice do terreno, não um modelo de inundação. Em um rio grande e regulado por represa, a cheia pode subir mais de 3 m.
+- O GLO-30 é um modelo de superfície de 30 m; a população por edificação segue a área construída no solo e ignora a altura e o uso da edificação.
+- O Rio Gorutuba e a represa Bico da Pedra nos mapas vêm da BC250 do IBGE (1:250.000) e servem só de orientação; não entram em nenhum cálculo.
+
+A lista completa, a tabela de dados, as licenças e os passos para reproduzir estão no [estudo de caso no GitHub (em inglês)](https://github.com/sam35marques/geo-portfolio/tree/main/projects/01b-hazard-exposure-janauba).
+
+## Mapa interativo
+
+<iframe src="../../projects/hazard-exposure-janauba/exposure_map_pt.html" width="100%" height="640" style="border:1px solid #E3E6EE; border-radius:8px;" title="Mapa interativo de moradores expostos por hexágono H3 em Janaúba"></iframe>

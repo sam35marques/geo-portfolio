@@ -1,0 +1,68 @@
+---
+title: "Exposição a perigos em Montes Claros, MG"
+subtitle: "Cerca de 25.800 moradores (6,6% da população urbana) vivem em edificações em baixadas suscetíveis a inundação ou em encostas íngremes."
+description: "Estimativa, com dados abertos, de quantas pessoas vivem em terrenos sujeitos a perigos: HAND, declividade, população dasimétrica no Open Buildings e comparação com a Kontur Population em células H3."
+image: ../../projects/hazard-exposure-montes-claros/hero_exposure_h3_pt.png
+---
+
+![](../../projects/hazard-exposure-montes-claros/hero_exposure_h3_pt.png){fig-alt="Painel com o mapa de moradores expostos por hexágono H3 em Montes Claros"}
+
+[Estudo completo e código no GitHub (em inglês)](https://github.com/sam35marques/geo-portfolio/tree/main/projects/01-hazard-exposure-montes-claros){.btn .btn-primary}
+[Resumo de uma página (PDF)](../../projects/hazard-exposure-montes-claros/one-pager_pt.pdf){.btn .btn-outline-primary}
+[Mapa interativo](../../projects/hazard-exposure-montes-claros/exposure_map_pt.html){.btn .btn-outline-primary}
+
+## Problema
+
+Montes Claros tem 414.240 habitantes (Censo 2022) e fica no norte de Minas Gerais. A área urbana cresceu ao longo de pequenos córregos e subiu as encostas das serras em volta. O planejamento local precisa saber quantas pessoas vivem em terrenos sujeitos a perigos, e onde, em uma escala mais fina que a do setor censitário. Este estudo faz essa estimativa só com dados abertos.
+
+Este é um estudo de **exposição**: conta as pessoas em áreas sujeitas a perigos. Não inclui vulnerabilidade; por isso, não mede risco.
+
+![](../../projects/hazard-exposure-montes-claros/location_montes_claros_pt.png){fig-alt="Localização de Montes Claros na América do Sul, no Brasil e em Minas Gerais"}
+
+## Método
+
+1. **Área de estudo:** as 19 Regiões de Planejamento do perímetro urbano (145,2 km², 94,7% da população do município).
+2. **Terreno:** Copernicus GLO-30 de 30 m, reprojetado para SIRGAS 2000 / UTM 23S. Declividade pelo método de Horn; íngreme significa ≥ 30% (lei brasileira de parcelamento do solo).
+3. **HAND:** os córregos começam com 2 km² de área de contribuição. Suscetível a inundação significa HAND ≤ 3 m, valor fixado antes de qualquer comparação.
+4. **População:** moradores dos setores do Censo 2022 distribuídos nas edificações do Google Open Buildings v3 (confiança ≥ 0,75), pela área da edificação.
+5. **Exposição:** uma edificação está exposta quando seu ponto representativo cai em uma zona de perigo. Totais por Região de Planejamento e por célula H3 de resolução 8.
+6. **Conferência e sensibilidade:** comparação com a carta de suscetibilidade SGB/CPRM 2014 e com a Kontur Population; novos cálculos com HAND de 1–5 m, córregos de 1–3 km², confiança das edificações de 0,65–0,75 e outros dois modelos de elevação (ALOS PALSAR RTC e FABDEM, sem edificações e árvores).
+
+## Resultados
+
+| Zona de perigo (parâmetros principais) | Edificações | Moradores | Parcela dos moradores |
+|---|---:|---:|---:|
+| Suscetível a inundação (HAND ≤ 3 m, córregos ≥ 2 km²) | 10.360 | 25.225 | 6,43% |
+| Encosta íngreme (≥ 30%) | 116 | 446 | 0,11% |
+| Setores de risco alto do SGB 2012 | 125 | 254 | 0,06% |
+| **Qualquer uma das anteriores** | **10.556** | **25.827** | **6,58%** |
+| Todas as edificações do perímetro | 152.726 | 392.218 | 100% |
+
+As baixadas suscetíveis a inundação respondem por quase toda a exposição. Maracanã (4.369 moradores), Renascença (2.939) e Major Prates (2.595) têm mais pessoas expostas.
+
+![](../../projects/hazard-exposure-montes-claros/hand_flood_prone_pt.png){fig-alt="Áreas suscetíveis a inundação pelo HAND em Montes Claros"}
+
+A zona HAND ≤ 3 m cobre 85,4% da área que o SGB 2014 classifica como de *alta* suscetibilidade a inundação. Isso é concordância, não validação: a carta também usa a altura acima da drenagem.
+
+![](../../projects/hazard-exposure-montes-claros/hand_vs_sgb_pt.png){fig-alt="HAND comparado com a carta de suscetibilidade SGB 2014"}
+
+Em 176 células H3 r8 habitadas, a estimativa dasimétrica e a Kontur Population concordam, com r de Pearson = 0,944. O total da Kontur é 3% maior.
+
+![](../../projects/hazard-exposure-montes-claros/kontur_vs_census_pt.png){fig-alt="Kontur Population comparada com a estimativa baseada no Censo por célula H3"}
+
+![](../../projects/hazard-exposure-montes-claros/slope_steep_pt.png){fig-alt="Encostas íngremes em Montes Claros"}
+
+## Limitações
+
+- O modelo de elevação importa tanto quanto o limiar do HAND. Com HAND ≤ 3 m, os moradores em baixadas suscetíveis são 25.225 com o GLO-30, 34.652 com o ALOS RTC e 38.920 com o FABDEM. O GLO-30, um modelo de superfície, deve dar o valor mais baixo.
+- Com córregos ≥ 2 km², os moradores em baixadas suscetíveis variam de 9.377 (HAND ≤ 1 m) a 42.044 (HAND ≤ 5 m) no GLO-30.
+- A exposição em encostas íngremes é pequena e, em parte, efeito do modelo de superfície: 446 moradores com o GLO-30 e 57 com o FABDEM.
+- O HAND é um índice do terreno, não um modelo de inundação: não há chuva, vazão nem tempo de retorno.
+- O GLO-30 é um modelo de superfície de 30 m; telhados e árvores elevam o terreno, e córregos canalizados sob as ruas não aparecem.
+- A população por edificação segue a área construída no solo e ignora a altura e o uso da edificação.
+
+A lista completa, a tabela de dados, as licenças e os passos para reproduzir estão no [estudo de caso no GitHub (em inglês)](https://github.com/sam35marques/geo-portfolio/tree/main/projects/01-hazard-exposure-montes-claros).
+
+## Mapa interativo
+
+<iframe src="../../projects/hazard-exposure-montes-claros/exposure_map_pt.html" width="100%" height="640" style="border:1px solid #E3E6EE; border-radius:8px;" title="Mapa interativo de moradores expostos por hexágono H3"></iframe>

@@ -1,0 +1,5 @@
+# Vale para todas as páginas de site/pt/
+lang: pt
+format:
+  html:
+    lang: pt
