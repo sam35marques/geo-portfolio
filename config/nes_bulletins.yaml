@@ -1,0 +1,82 @@
+# Boletins sismológicos do NES/Unimontes (Projeto 2).
+# Lista copiada da página do NES em 2026-12-03:
+#   https://unimontes.br/projetos-e-servicos/nucleo-de-estudos-sismologicos-nes/
+# 64 arquivos únicos, ~88 MB no total. O servidor recusa clientes que não sejam navegador
+# (HTTP 403), então os PDFs são baixados manualmente para data/raw/seismic/nes_bulletins/
+# com o MESMO nome de arquivo da URL.
+# Boletins públicos; crédito ao NES/Unimontes.
+# Observações:
+#   - "Período 2018" e "Período 2019" apontam para o mesmo arquivo (edição especial 2019),
+#     que só cobre 2019: não há dados de 2018 publicados.
+#   - 2014–2021: só edições especiais (anuais). Mensais a partir de jan/2022;
+#     set–dez/2022 só na edição especial 2022.
+#   - PROBLEMA NA FONTE (conferido em 2026-12-03): o arquivo "junho_2023" contém o boletim
+#     de JULHO/2023 (Edição Nº 07), e o link "Julho/2023" leva ao mesmo conteúdo. Não há
+#     boletim mensal de junho/2023 publicado; junho/2023 vem da Edição Especial 2023.
+#     Por isso o "Julho/2023" está marcado como duplicate_of e não precisa ser baixado.
+#   - O verificador (01_check_bulletins.py) compara o cabeçalho de cada PDF com o rótulo.
+bulletins:
+    - {label: "Boletim 2014", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2014-compactado.pdf"}
+    - {label: "Boletim 2015", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2015-compactado.pdf"}
+    - {label: "Boletim 2016", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2016-compactado.pdf"}
+    - {label: "Boletim 2017", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2017-compactado.pdf"}
+    - {label: "Período 2018-2019", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2019-compactado.pdf"}
+    - {label: "Boletim 2020", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2020-compactado.pdf"}
+    - {label: "Boletim 2021", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim_edicao_especial_2021-compactado.pdf"}
+    - {label: "Boletim Janeiro/2022", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim-Janeiro-2022-compactado.pdf"}
+    - {label: "Boletim Fevereiro/2022", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim-fevereiro-2022-compactado.pdf"}
+    - {label: "Boletim Março/2022", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim-marco-2022-compactado.pdf"}
+    - {label: "Boletim Abril/2022", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim-abril-2022-compactado.pdf"}
+    - {label: "Boletim Maio/2022", url: "https://unimontes.br/wp-content/uploads/2024/03/Boletim-maio-2022-compactado.pdf"}
+    - {label: "Boletim Junho/2022", url: "https://unimontes.br/wp-content/uploads/2022/08/Boletim-junho-2022-1.pdf"}
+    - {label: "Boletim Julho/2022", url: "https://unimontes.br/wp-content/uploads/2022/08/Boletim-julho-2022-1.pdf"}
+    - {label: "Boletim Agosto/2022", url: "https://unimontes.br/wp-content/uploads/2022/09/Boletim-agosto-2022.pdf"}
+    - {label: "Boletim Especial/2022", url: "https://unimontes.br/wp-content/uploads/2023/04/Boletim_edicao_especial_2022-1.pdf"}
+    - {label: "Boletim Janeiro/2023", url: "https://unimontes.br/wp-content/uploads/2023/04/Boletim-janeiro-2023_compressed.pdf"}
+    - {label: "Boletim Fevereiro/2023", url: "https://unimontes.br/wp-content/uploads/2023/04/Boletim-fevereiro-2023_compressed-2.pdf"}
+    - {label: "Boletim Março/2023", url: "https://unimontes.br/wp-content/uploads/2023/04/Boletim-Marco-2023_compressed.pdf"}
+    - {label: "Boletim Abril/2023", url: "https://unimontes.br/wp-content/uploads/2023/05/boletim_sismologico_abril_2023_menor.pdf"}
+    - {label: "Boletim Maio/2023", url: "https://unimontes.br/wp-content/uploads/2023/06/boletim_sismiologico_maio_2023.pdf"}
+    - {label: "Boletim Junho/2023", url: "https://unimontes.br/wp-content/uploads/2023/08/unimontes_boletim_sismologico_junho_2023.pdf"}
+    - {label: "Boletim Julho/2023", url: "https://unimontes.br/wp-content/uploads/2023/08/unimontes_boletim_sismologico_julho_2023.pdf", duplicate_of: "unimontes_boletim_sismologico_junho_2023.pdf"}
+    - {label: "Boletim Agosto/2023", url: "https://unimontes.br/wp-content/uploads/2023/09/boletim_sismologico_agosto_2023.pdf"}
+    - {label: "Boletim Setembro/2023", url: "https://unimontes.br/wp-content/uploads/2023/10/boletim_setembro_2023.pdf"}
+    - {label: "Boletim Outubro/2023", url: "https://unimontes.br/wp-content/uploads/2023/11/boletim_sismologico_unimontes_outubro_2023.pdf"}
+    - {label: "Boletim Novembro/2023", url: "https://unimontes.br/wp-content/uploads/2023/12/boletim_sismologico_unimontes_nov_2023.pdf"}
+    - {label: "Boletim Dezembro/2023", url: "https://unimontes.br/wp-content/uploads/2024/02/boletim_sismologico_dezembro_2023.pdf"}
+    - {label: "Boletim Especial/2023", url: "https://unimontes.br/wp-content/uploads/2024/02/boletim_edicao_especial_2023_unimontes.pdf"}
+    - {label: "Boletim Janeiro/2024", url: "https://unimontes.br/wp-content/uploads/2024/02/boletim_sismologico_janeiro_2024.pdf"}
+    - {label: "Boletim Fevereiro/2024", url: "https://unimontes.br/wp-content/uploads/2024/03/fev_2024_boletim_sismologico.pdf"}
+    - {label: "Boletim Março/2024", url: "https://unimontes.br/wp-content/uploads/2024/04/boletim_marco_2024_sismologico.pdf"}
+    - {label: "Boletim Abril/2024", url: "https://unimontes.br/wp-content/uploads/2024/05/boletim_sismologico_abril_2024.pdf"}
+    - {label: "Boletim Maio/2024", url: "https://unimontes.br/wp-content/uploads/2024/06/boletim_sismologico_maio_2024.pdf"}
+    - {label: "Boletim Junho/2024", url: "https://unimontes.br/wp-content/uploads/2024/08/boletim_sismo_junho_2024.pdf"}
+    - {label: "Boletim Julho/2024", url: "https://unimontes.br/wp-content/uploads/2024/08/boletim_sismo_julho_2024.pdf"}
+    - {label: "Boletim Agosto/2024", url: "https://unimontes.br/wp-content/uploads/2024/09/boletim_sismo_agosto_2024.pdf"}
+    - {label: "Boletim Setembro/2024", url: "https://unimontes.br/wp-content/uploads/2024/11/boletim_sismologico_setembro_2024.pdf"}
+    - {label: "Boletim Outubro/2024", url: "https://unimontes.br/wp-content/uploads/2024/11/boletim_sismologico_outubro_2024.pdf"}
+    - {label: "Boletim Novembro/2024", url: "https://unimontes.br/wp-content/uploads/2024/12/boletim_sismologico_novembro_2024.pdf"}
+    - {label: "Boletim Dezembro/2024", url: "https://unimontes.br/wp-content/uploads/2025/02/Boletim-Dezembro-2024_compressed.pdf"}
+    - {label: "Boletim Especial/2024", url: "https://unimontes.br/wp-content/uploads/2025/02/Boletim_sismologico_especial_2024_.pdf"}
+    - {label: "Boletim Janeiro/2025", url: "https://unimontes.br/wp-content/uploads/2025/02/Boletim-Janeiro-2025_compressed.pdf"}
+    - {label: "Boletim Fevereiro/2025", url: "https://unimontes.br/wp-content/uploads/2025/03/Boletim_Fevereiro_2025_a.pdf"}
+    - {label: "Boletim Março/2025", url: "https://unimontes.br/wp-content/uploads/2025/04/Boletim-sismo_Marco-2025.pdf"}
+    - {label: "Boletim Abril/2025", url: "https://unimontes.br/wp-content/uploads/2025/05/Boletim_sismologico_abril_2025_compressed.pdf"}
+    - {label: "Boletim Maio/2025", url: "https://unimontes.br/wp-content/uploads/2025/06/boletim_sismologico-maio-2025.pdf"}
+    - {label: "Boletim Junho/2025", url: "https://unimontes.br/wp-content/uploads/2025/08/Boletim-Junho-2025_compressed.pdf"}
+    - {label: "Boletim Julho/2025", url: "https://unimontes.br/wp-content/uploads/2025/08/Boletim-Julho-2025_compressed.pdf"}
+    - {label: "Boletim Agosto/2025", url: "https://unimontes.br/wp-content/uploads/2025/09/Boletim-Agosto-2025_compressed.pdf"}
+    - {label: "Boletim Setembro/2025", url: "https://unimontes.br/wp-content/uploads/2025/10/boletim_sismo_setembro_2025.pdf"}
+    - {label: "Boletim Outubro/2025", url: "https://unimontes.br/wp-content/uploads/2025/12/boletim_sismo_out_2025_comp.pdf"}
+    - {label: "Boletim Novembro/2025", url: "https://unimontes.br/wp-content/uploads/2025/12/boletim_sismo_nov_novembro-2025.pdf"}
+    - {label: "Boletim Dezembro/2025", url: "https://unimontes.br/wp-content/uploads/2026/01/boletim_sismos_dezembro-2025.pdf"}
+    - {label: "Boletim Janeiro/2026", url: "https://unimontes.br/wp-content/uploads/2026/02/Boletim_sismo-janeiro-2026_compressed.pdf"}
+    - {label: "Boletim Fevereiro/2026", url: "https://unimontes.br/wp-content/uploads/2026/03/boletim_sismico_fev_2026.pdf"}
+    - {label: "Boletim Março/2026", url: "https://unimontes.br/wp-content/uploads/2026/04/Boletim_Sismico-marco-2026.pdf"}
+    - {label: "Boletim Abril/2026", url: "https://unimontes.br/wp-content/uploads/2026/07/Boletim-Sismico-Edicao-abril-2026_compressed.pdf"}
+    - {label: "Boletim Maio/2026", url: "https://unimontes.br/wp-content/uploads/2026/07/Boletim-Sismico-Edicao-maio-2026_compressed.pdf"}
+    - {label: "Boletim Junho/2026", url: "https://unimontes.br/wp-content/uploads/2026/07/Boletim-Sismico-Edicao-junho-2026_compressed.pdf"}
+    - {label: "Boletim Julho/2026", url: "https://unimontes.br/wp-content/uploads/2026/08/Boletim-Sismico-Edicao-julho-2026.pdf"}
+    - {label: "Boletim Agosto/2026", url: "https://unimontes.br/wp-content/uploads/2026/09/Boletim-Sismico-Edicao-agosto-2026_compressed.pdf"}
+    - {label: "Boletim Setembro/2026", url: "https://unimontes.br/wp-content/uploads/2026/11/Boletim-Sismico-Edicao-setembro-2026_compressed.pdf"}
+    - {label: "Boletim Outubro/2026", url: "https://unimontes.br/wp-content/uploads/2026/11/Boletim-Sismico-Edicao-outubro-2026_compressed.pdf"}

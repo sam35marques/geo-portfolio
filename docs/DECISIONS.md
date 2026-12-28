@@ -16,6 +16,51 @@ Before modelling, each project also records its **analysis frame**: question, un
 
 ---
 
+## 2026-12-28 — Full 5 km building export and main map  [P02]
+- Decision: use a separate Open Buildings export for Project 2 that covers the whole 5 km zone (`gee_open_buildings_5km.js`). The Project 1 file is unchanged. This replaces the partial coverage described in the 2026-12-23 entry.
+- Check: both exports hold the same number of buildings in their common area; step 6 stops if they differ.
+- Consequence: `area_covered_pct` is now 100 for every distance. Counts at 1 and 2 km did not change; only the 5 km counts did (`building_proximity.csv`).
+- Decision (map): the mapped area is the 5 km zone, so natural events of the city outside it are not drawn; the map states how many are shown. Natural events keep the NES classification.
+
+## 2026-12-23 — Building proximity and time patterns  [P02]
+- Decision (proximity): count Open Buildings centroids within 1, 2 and 5 km of the nearest cluster edge (convex hull), confidence ≥ 0.75 as in Project 1. Also reported: confidence 0.65 and 0.70, and distances from the cluster centre.
+- Consequence: counts depend strongly on the confidence cut and on the reference used (`building_proximity.csv`). The Project 1 building export does not cover the whole 5 km zone (`area_covered_pct`), so the 5 km count is a minimum. This is proximity, not damage or vibration.
+- Decision (time): the natural series uses Montes Claros only, because the bulletins cover the north of the state until 2022 and all of Minas Gerais from 2023. Years with station outages reported in the bulletins, and 2026, are drawn pale. No Gutenberg-Richter fit: few natural events in the city, and the state coverage changes within the series.
+- Open point: the bulletins do not explain the step in blast magnitudes between 2017 and 2019, which may be a change of scale, station or practice.
+
+## 2026-12-23 — Blast clusters from 2022 epicentres, checked against SIGMINE  [P02]
+- Decision (author): cluster the artificial events that have coordinates (January–August 2022) with DBSCAN, `eps` = 200 m and `min_samples` = 5, and check the clusters against ANM mining concessions.
+- Alternatives considered: use the SIGMINE polygons as blast sources (large, overlapping, and most show no blasting); wait for more coordinates from NES.
+- Reason: the points form two groups. The result barely changes from 150 to 250 m; at 300 m the two groups merge (`blast_clusters_sensitivity.csv`).
+- Consequence: cluster positions describe 2022. Using them for other years assumes the same quarries stayed active. All located events fall inside mining concessions (`blast_mining_check.csv`), but this shows consistency, not independent validation: the bulletins do not say whether quarry positions were used to locate events. Process holders are not published.
+- New package: `scikit-learn` (DBSCAN).
+
+## 2026-12-23 — One catalogue from monthly and annual editions  [P02]
+- Decision: match natural events by time and epicentre (within 0.1°) and artificial events by identical time. Annual values prevail. Coordinates come from whichever edition has them; none are imputed. Doubtful cases are flagged, not deleted.
+- 3 h offset: five natural events of 2023 are printed exactly 3 h later in the monthly bulletin. The annual time is kept, on the assumption that the monthly one is UTC. Natural events of 2023 found only in monthly bulletins are flagged `time_basis_uncertain` and must be left out of hour-of-day analysis, or tested.
+- Corrected: the year of two rows that did not match their edition; one municipality spelling (Umburatiba); the municipality of 20 rows whose column holds a number (taken from the table title). All but the spelling are flagged.
+- Not corrected: one blast with magnitude 5.5 (flag `magnitude_outlier`, probably a typing error) and one event dated 24 h apart in two monthly bulletins (first date kept).
+- Consequence: `nes_catalogue.csv` (one row per event, with source file and page) stays in `data/processed/` and is not published; readers get the bulletins from the NES page. `catalogue_qa.csv` holds the counts per flag.
+
+## 2026-12-23 — Reading the bulletin tables: geometry, not running text  [P02]
+- Decision: assign each event the date written in the grid cell that contains it (multi-event days use merged date cells); read characters in the PDF's internal order; remove the "Org. FERREIRA..." credit, which overprints some rows; keep every value as printed (`*_raw`).
+- Alternatives considered: line-by-line text (gives wrong days on multi-event dates); pdfplumber's automatic tables (the background grid breaks them into dozens of empty columns); OCR (adds digit errors).
+- Reason: the bulletins publish counts per day or month, so the result can be checked against the source itself.
+- Consequence: `extraction_log.csv` holds the check for each bulletin and section. The one mismatch is in the source: in May 2024 the count grid says day 24 and the table says day 27.
+- Source issues kept visible for the QA step, not corrected here: a number in the municipality column (Sept and Nov 2025); years that do not match the edition (one row in 2014, one in 2015); natural events 3 h apart between the 2023 annual and monthly editions; no 2018 data.
+- Open point: artificial events have coordinates only from January to August 2022, so blast clusters (DBSCAN) would rest on that window. Decided the same day (entry above).
+
+## 2026-12-03 — June 2023 monthly bulletin missing at source  [P02]
+- Decision: take June 2023 events from the 2023 special (annual) edition. The site's "Junho/2023" link serves the July 2023 bulletin (header "Edição Nº 07 ... Julho de 2023"), and the "Julho/2023" link serves the same content (reported by the author). The July link is marked `duplicate_of` in `config/nes_bulletins.yaml`.
+- Alternatives considered: ask NES for the June file; leave June 2023 as a gap.
+- Reason: the 2023 special edition lists June 2023 natural events (with coordinates) and Montes Claros artificial events. It is an official NES publication.
+- Consequence: `01_check_bulletins.py` now compares each PDF's header period with its site label and stores `period_in_pdf` and `period_match` in the inventory. All other 62 files match. Monthly versus annual records for June 2023 cannot be cross-checked, so this is a limitation. NES can be told about the broken link.
+
+## 2026-12-03 — Seismic catalogue built from the public NES/Unimontes bulletins  [P02]
+- Decision: build the catalogue by extracting the tables of the public NES/Unimontes monthly and annual bulletins (PDF). Credit goes to NES/Unimontes.
+- Reason: the bulletins are the official public record, and anyone can download them.
+- Consequence: extraction QA (`extraction_log.csv`) is part of the deliverable. Every output credits NES/Unimontes.
+
 ## 2026-12-03 — Named rivers and reservoir on the Janaúba maps: IBGE BC250 2023  [P01 · Janaúba]
 - Decision: show and label the Gorutuba River and the Bico da Pedra reservoir on the location board and the web map, from the IBGE BC250 2023 (1:250,000). New step `13_named_hydrography.py` clips the named drainage and water bodies to the municipality + 5 km; `08_figures.py` and `09_web_map.py` draw them only when `config/<city>.yaml` has a `hydrography` block.
 - Alternatives considered: OpenStreetMap waterways (ODbL, finer, but the Overpass API did not respond on 2026-11-25); ANA hydrography (BHO, 1:250,000-based, larger download, names less complete for small streams).

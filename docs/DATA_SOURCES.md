@@ -213,6 +213,7 @@ Same providers, licences and citations as the Montes Claros entries above; only 
 | ibge_municipality (Janaúba) | `data/raw/boundaries/ibge/municipio_3135100.geojson` | automatic, `load_municipality()` (URL in `config/janauba.yaml`) | 2026-11-25 | IBGE code 3135100; 2,181 km² |
 | dem_glo30 (Janaúba) | `data/raw/dem/copernicus_glo30_janauba/Copernicus_DSM_COG_10_{S16,S17}_00_W044_00_DEM.tif` | `01_download_data.py --city janauba` | 2026-11-25 | sizes and SHA-256 in `data/raw/download_log_janauba.csv` |
 | open_buildings (Janaúba) | `data/raw/buildings/open_buildings/open_buildings_v3_janauba.csv` | `projects/01b-hazard-exposure-janauba/scripts/gee_exports_janauba.js` | 2026-11-25 | bbox −43.3485, −15.8786, −43.2570, −15.7671 (urban area + 500 m); confidence ≥ 0.65; GEE console reported **49,811** buildings |
+| open_buildings (P02, 5 km zone) | `data/raw/buildings/open_buildings/open_buildings_v3_p02_blast_5km.csv` | `projects/02-seismicity-montes-claros/scripts/gee_open_buildings_5km.js` | 2026-12-28 | bbox −43.9482, −16.7361, −43.8364, −16.6241 (blast clusters + 5.5 km); confidence ≥ 0.65; 96,900 buildings in the file; same count as the Project 1 export in the common area |
 | dem_fabdem (Janaúba) | `data/raw/dem/fabdem/janauba/fabdem_v1-2_janauba.tif` | same GEE script | 2026-11-25 | region −43.60, −16.12, −43.01, −15.53; non-commercial licence, not published |
 | ibge_census_2022, kontur_population | same files as Montes Claros | — | — | the urban area is built from the census tracts (`aoi.source: census_urban_tracts`) |
 
@@ -233,7 +234,41 @@ No SGB/CPRM susceptibility chart or risk-sector map was found for Janaúba (RIGE
 | Local path | `data/raw/hydrography/ibge_bc250/bc250_2023_11_23.zip` |
 | Notes | 1:250,000 scale: positions are generalised, so the BC250 Gorutuba does not match the GLO-30 streams line by line. Not used in any calculation. BC250 spells the reservoir "Represa Bico de Pedra"; maps use the local name "Bico da Pedra". |
 
+## nes_bulletins — NES/Unimontes seismic bulletins (PDF), 2014 to October 2026
+
+| Field | Content |
+|---|---|
+| ID | `config/nes_bulletins.yaml` (64 links, 63 unique files) |
+| Layer / project | natural earthquakes (Norte de Minas, later all of Minas Gerais) and artificial events (quarry blasts) in Montes Claros; P02 |
+| Provider and URL | Núcleo de Estudos Sismológicos da Universidade Estadual de Montes Claros (NES/Unimontes) — https://unimontes.br/projetos-e-servicos/nucleo-de-estudos-sismologicos-nes/ |
+| Version / file | annual special editions 2014–2024, except 2018: the site's 2018 and 2019 links open the same file, which only covers 2019 and monthly bulletins from January 2022 to October 2026. September–December 2022 appear only in the 2022 special edition. The site's June 2023 link serves the July 2023 bulletin, so June 2023 comes from the 2023 special edition (DECISIONS 2026-12-03). |
+| Access date | 2026-12-03 |
+| License | public bulletins, free to download from the NES page; credit NES/Unimontes. The event table built from them is not redistributed |
+| Citation | Núcleo de Estudos Sismológicos da Unimontes (NES/Unimontes). Boletim Sísmico (monthly and annual special editions), 2014–2026. Montes Claros: Unimontes. Tables organised by M. F. F. Ferreira. |
+| How to download | manually in a browser (the server returns HTTP 403 to scripts), keeping the file name from the URL; `01_check_bulletins.py` writes a link page and checks the files (size, SHA-256, edition header) |
+| Local path | `data/raw/seismic/nes_bulletins/` and `data/raw/seismic/nes_bulletins_inventory.csv` |
+| Notes | The bulletins use data from OBSIS/UnB, IAG/USP and the NES stations. The 2014 edition writes dates as month/day/year. Artificial events have coordinates only in the monthly bulletins of January–August 2022. Some monthly bulletins of 2023 print natural-event times 3 h ahead of the annual edition (probably UTC). The 2019 edition reports months with stations partly or fully off, and other editions carry similar notes. |
+
+## anm_sigmine — ANM SIGMINE, active mining processes
+
+| Field | Content |
+|---|---|
+| ID | `mining` block in `config/seismicity.yaml` |
+| Layer / project | mining process polygons that touch the bounding box of Montes Claros; P02, check of the blast clusters |
+| Provider and URL | Agência Nacional de Mineração (ANM) — https://geo.anm.gov.br/arcgis/rest/services/SIGMINE/dados_anm/MapServer/0 |
+| Version / file | `sigmine_montes_claros_2026-12-23.geojson` (SIGMINE is updated daily) |
+| Access date | 2026-12-23 |
+| License | public data of the Brazilian federal government; cite ANM/SIGMINE and the access date |
+| Citation | Agência Nacional de Mineração (ANM). SIGMINE – Sistema de Informações Geográficas da Mineração: processos minerários ativos. Brasília: ANM. Accessed 2026-12-23. |
+| How to download | `04_download_sigmine.py` (REST query; the state zip at app.anm.gov.br did not respond on this date) |
+| Local path | `data/raw/mining/anm_sigmine/` |
+| Notes | A polygon is a legal right, not the pit: concessions overlap and can be much larger than the quarry. The raw file has the holder's name; outputs leave it out. |
+
 ## Derived layers (not raw)
+
+- `data/processed/p02/blast_clusters.gpkg` — located blasts of 2022 (`points`), cluster hulls (`clusters`) and SIGMINE polygons without holder names (`mining`), written by `05_blast_clusters.py`.
+
+- `data/interim/p02/catalogue_extracted.csv` — one row per event row read from the NES bulletins, with the PDF text kept as is (`*_raw`), written by `02_extract_bulletins.py`. QA per bulletin is in `projects/02-seismicity-montes-claros/outputs/tables/extraction_log.csv`.
 
 - `data/interim/p01/janauba/hydro_bc250.gpkg` — BC250 named drainage (layer `rivers`, dissolved by name) and water bodies (layer `waterbodies`), clipped to the Janaúba municipality + 5 km, written by `13_named_hydrography.py`. Map context only.
 

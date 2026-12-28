@@ -1,0 +1,127 @@
+label,period_in_pdf,source_file,section,rows_extracted,rows_unparsed,dates_unresolved,date_format,date_format_reason,published_count_unit,published_total,count_check
+Boletim 2014,especial 2014,Boletim_edicao_especial_2014-compactado.pdf,natural,26,0,0,MDY,second_field_gt_12,month,26,ok
+Boletim 2014,especial 2014,Boletim_edicao_especial_2014-compactado.pdf,artificial,70,0,0,MDY,second_field_gt_12,month,70,ok
+Boletim 2015,especial 2015,Boletim_edicao_especial_2015-compactado.pdf,natural,60,0,0,DMY,first_field_gt_12,month,60,ok
+Boletim 2015,especial 2015,Boletim_edicao_especial_2015-compactado.pdf,artificial,117,0,0,DMY,first_field_gt_12,month,117,ok
+Boletim 2016,especial 2016,Boletim_edicao_especial_2016-compactado.pdf,natural,36,0,0,DMY,first_field_gt_12,month,36,ok
+Boletim 2016,especial 2016,Boletim_edicao_especial_2016-compactado.pdf,artificial,127,0,0,DMY,first_field_gt_12,month,127,ok
+Boletim 2017,especial 2017,Boletim_edicao_especial_2017-compactado.pdf,natural,11,0,0,DMY,first_field_gt_12,month,11,ok
+Boletim 2017,especial 2017,Boletim_edicao_especial_2017-compactado.pdf,artificial,136,0,0,DMY,first_field_gt_12,month,136,ok
+Período 2018-2019,especial 2019,Boletim_edicao_especial_2019-compactado.pdf,natural,5,0,0,DMY,first_field_gt_12,month,5,ok
+Período 2018-2019,especial 2019,Boletim_edicao_especial_2019-compactado.pdf,artificial,108,0,0,DMY,first_field_gt_12,month,108,ok
+Boletim 2020,especial 2020,Boletim_edicao_especial_2020-compactado.pdf,natural,0,0,0,,no_dates,month,0,ok
+Boletim 2020,especial 2020,Boletim_edicao_especial_2020-compactado.pdf,artificial,168,0,0,DMY,first_field_gt_12,month,168,ok
+Boletim 2021,especial 2021,Boletim_edicao_especial_2021-compactado.pdf,natural,2,0,0,DMY,first_field_gt_12,month,2,ok
+Boletim 2021,especial 2021,Boletim_edicao_especial_2021-compactado.pdf,artificial,198,0,0,DMY,first_field_gt_12,month,198,ok
+Boletim Janeiro/2022,2022-01,Boletim-Janeiro-2022-compactado.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Janeiro/2022,2022-01,Boletim-Janeiro-2022-compactado.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Fevereiro/2022,2022-02,Boletim-fevereiro-2022-compactado.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Fevereiro/2022,2022-02,Boletim-fevereiro-2022-compactado.pdf,artificial,17,0,0,DMY,first_field_gt_12,day,17,ok
+Boletim Março/2022,2022-03,Boletim-marco-2022-compactado.pdf,natural,1,0,0,DMY,ambiguous_default_DMY,day,1,ok
+Boletim Março/2022,2022-03,Boletim-marco-2022-compactado.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Abril/2022,2022-04,Boletim-abril-2022-compactado.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Abril/2022,2022-04,Boletim-abril-2022-compactado.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Maio/2022,2022-05,Boletim-maio-2022-compactado.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Maio/2022,2022-05,Boletim-maio-2022-compactado.pdf,artificial,20,0,0,DMY,first_field_gt_12,day,20,ok
+Boletim Junho/2022,2022-06,Boletim-junho-2022-1.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Junho/2022,2022-06,Boletim-junho-2022-1.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Julho/2022,2022-07,Boletim-julho-2022-1.pdf,natural,1,0,0,DMY,first_field_gt_12,day,1,ok
+Boletim Julho/2022,2022-07,Boletim-julho-2022-1.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Agosto/2022,2022-08,Boletim-agosto-2022.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Agosto/2022,2022-08,Boletim-agosto-2022.pdf,artificial,17,0,0,DMY,first_field_gt_12,day,17,ok
+Boletim Especial/2022,especial 2022,Boletim_edicao_especial_2022-1.pdf,natural,1,0,0,DMY,ambiguous_default_DMY,month,1,ok
+Boletim Especial/2022,especial 2022,Boletim_edicao_especial_2022-1.pdf,artificial,175,0,0,DMY,first_field_gt_12,month,175,ok
+Boletim Janeiro/2023,2023-01,Boletim-janeiro-2023_compressed.pdf,natural,6,0,0,DMY,first_field_gt_12,day,6,ok
+Boletim Janeiro/2023,2023-01,Boletim-janeiro-2023_compressed.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Fevereiro/2023,2023-02,Boletim-fevereiro-2023_compressed-2.pdf,natural,2,0,0,DMY,first_field_gt_12,day,2,ok
+Boletim Fevereiro/2023,2023-02,Boletim-fevereiro-2023_compressed-2.pdf,artificial,10,0,0,DMY,first_field_gt_12,day,10,ok
+Boletim Março/2023,2023-03,Boletim-Marco-2023_compressed.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Março/2023,2023-03,Boletim-Marco-2023_compressed.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Abril/2023,2023-04,boletim_sismologico_abril_2023_menor.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Abril/2023,2023-04,boletim_sismologico_abril_2023_menor.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Maio/2023,2023-05,boletim_sismiologico_maio_2023.pdf,natural,5,0,0,DMY,first_field_gt_12,day,5,ok
+Boletim Maio/2023,2023-05,boletim_sismiologico_maio_2023.pdf,artificial,16,0,0,DMY,first_field_gt_12,day,16,ok
+Boletim Junho/2023,2023-07,unimontes_boletim_sismologico_junho_2023.pdf,natural,1,0,0,DMY,first_field_gt_12,day,1,ok
+Boletim Junho/2023,2023-07,unimontes_boletim_sismologico_junho_2023.pdf,artificial,10,0,0,DMY,first_field_gt_12,day,10,ok
+Boletim Agosto/2023,2023-08,boletim_sismologico_agosto_2023.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Agosto/2023,2023-08,boletim_sismologico_agosto_2023.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Setembro/2023,2023-09,boletim_setembro_2023.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Setembro/2023,2023-09,boletim_setembro_2023.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Outubro/2023,2023-10,boletim_sismologico_unimontes_outubro_2023.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Outubro/2023,2023-10,boletim_sismologico_unimontes_outubro_2023.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Novembro/2023,2023-11,boletim_sismologico_unimontes_nov_2023.pdf,natural,2,0,0,DMY,first_field_gt_12,day,2,ok
+Boletim Novembro/2023,2023-11,boletim_sismologico_unimontes_nov_2023.pdf,artificial,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Dezembro/2023,2023-12,boletim_sismologico_dezembro_2023.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Dezembro/2023,2023-12,boletim_sismologico_dezembro_2023.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Especial/2023,especial 2023,boletim_edicao_especial_2023_unimontes.pdf,natural,29,0,0,DMY,first_field_gt_12,month,29,ok
+Boletim Especial/2023,especial 2023,boletim_edicao_especial_2023_unimontes.pdf,artificial,150,0,0,DMY,first_field_gt_12,month,150,ok
+Boletim Janeiro/2024,2024-01,boletim_sismologico_janeiro_2024.pdf,natural,6,0,0,DMY,first_field_gt_12,day,6,ok
+Boletim Janeiro/2024,2024-01,boletim_sismologico_janeiro_2024.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Fevereiro/2024,2024-02,fev_2024_boletim_sismologico.pdf,natural,10,0,0,DMY,first_field_gt_12,day,10,ok
+Boletim Fevereiro/2024,2024-02,fev_2024_boletim_sismologico.pdf,artificial,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Março/2024,2024-03,boletim_marco_2024_sismologico.pdf,natural,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Março/2024,2024-03,boletim_marco_2024_sismologico.pdf,artificial,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Abril/2024,2024-04,boletim_sismologico_abril_2024.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Abril/2024,2024-04,boletim_sismologico_abril_2024.pdf,artificial,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Maio/2024,2024-05,boletim_sismologico_maio_2024.pdf,natural,7,0,0,DMY,first_field_gt_12,day,7,MISMATCH
+Boletim Maio/2024,2024-05,boletim_sismologico_maio_2024.pdf,artificial,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Junho/2024,2024-06,boletim_sismo_junho_2024.pdf,natural,22,0,0,DMY,first_field_gt_12,day,22,ok
+Boletim Junho/2024,2024-06,boletim_sismo_junho_2024.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Julho/2024,2024-07,boletim_sismo_julho_2024.pdf,natural,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Julho/2024,2024-07,boletim_sismo_julho_2024.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Agosto/2024,2024-08,boletim_sismo_agosto_2024.pdf,natural,5,0,0,DMY,ambiguous_default_DMY,day,5,ok
+Boletim Agosto/2024,2024-08,boletim_sismo_agosto_2024.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Setembro/2024,2024-09,boletim_sismologico_setembro_2024.pdf,natural,0,0,0,,no_dates,day,0,ok
+Boletim Setembro/2024,2024-09,boletim_sismologico_setembro_2024.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Outubro/2024,2024-10,boletim_sismologico_outubro_2024.pdf,natural,1,0,0,DMY,first_field_gt_12,day,1,ok
+Boletim Outubro/2024,2024-10,boletim_sismologico_outubro_2024.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Novembro/2024,2024-11,boletim_sismologico_novembro_2024.pdf,natural,3,0,0,DMY,first_field_gt_12,day,3,ok
+Boletim Novembro/2024,2024-11,boletim_sismologico_novembro_2024.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Dezembro/2024,2024-12,Boletim-Dezembro-2024_compressed.pdf,natural,6,0,0,DMY,first_field_gt_12,day,6,ok
+Boletim Dezembro/2024,2024-12,Boletim-Dezembro-2024_compressed.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Especial/2024,especial 2024,Boletim_sismologico_especial_2024_.pdf,natural,103,0,0,DMY,first_field_gt_12,month,103,ok
+Boletim Especial/2024,especial 2024,Boletim_sismologico_especial_2024_.pdf,artificial,147,0,0,DMY,first_field_gt_12,month,147,ok
+Boletim Janeiro/2025,2025-01,Boletim-Janeiro-2025_compressed.pdf,natural,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Janeiro/2025,2025-01,Boletim-Janeiro-2025_compressed.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Fevereiro/2025,2025-02,Boletim_Fevereiro_2025_a.pdf,natural,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Fevereiro/2025,2025-02,Boletim_Fevereiro_2025_a.pdf,artificial,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Março/2025,2025-03,Boletim-sismo_Marco-2025.pdf,natural,8,0,0,DMY,first_field_gt_12,day,8,ok
+Boletim Março/2025,2025-03,Boletim-sismo_Marco-2025.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Abril/2025,2025-04,Boletim_sismologico_abril_2025_compressed.pdf,natural,5,0,0,DMY,first_field_gt_12,day,5,ok
+Boletim Abril/2025,2025-04,Boletim_sismologico_abril_2025_compressed.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Maio/2025,2025-05,boletim_sismologico-maio-2025.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Maio/2025,2025-05,boletim_sismologico-maio-2025.pdf,artificial,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Junho/2025,2025-06,Boletim-Junho-2025_compressed.pdf,natural,3,0,0,DMY,first_field_gt_12,day,3,ok
+Boletim Junho/2025,2025-06,Boletim-Junho-2025_compressed.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Julho/2025,2025-07,Boletim-Julho-2025_compressed.pdf,natural,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Julho/2025,2025-07,Boletim-Julho-2025_compressed.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Agosto/2025,2025-08,Boletim-Agosto-2025_compressed.pdf,natural,5,0,0,DMY,first_field_gt_12,day,5,ok
+Boletim Agosto/2025,2025-08,Boletim-Agosto-2025_compressed.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Setembro/2025,2025-09,boletim_sismo_setembro_2025.pdf,natural,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Setembro/2025,2025-09,boletim_sismo_setembro_2025.pdf,artificial,10,0,0,DMY,first_field_gt_12,day,10,ok
+Boletim Outubro/2025,2025-10,boletim_sismo_out_2025_comp.pdf,natural,2,0,0,DMY,ambiguous_default_DMY,day,2,ok
+Boletim Outubro/2025,2025-10,boletim_sismo_out_2025_comp.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Novembro/2025,2025-11,boletim_sismo_nov_novembro-2025.pdf,natural,3,0,0,DMY,first_field_gt_12,day,3,ok
+Boletim Novembro/2025,2025-11,boletim_sismo_nov_novembro-2025.pdf,artificial,10,0,0,DMY,first_field_gt_12,day,10,ok
+Boletim Dezembro/2025,2025-12,boletim_sismos_dezembro-2025.pdf,natural,9,0,0,DMY,ambiguous_default_DMY,day,9,ok
+Boletim Dezembro/2025,2025-12,boletim_sismos_dezembro-2025.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Janeiro/2026,2026-01,Boletim_sismo-janeiro-2026_compressed.pdf,natural,8,0,0,DMY,first_field_gt_12,day,8,ok
+Boletim Janeiro/2026,2026-01,Boletim_sismo-janeiro-2026_compressed.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Fevereiro/2026,2026-02,boletim_sismico_fev_2026.pdf,natural,5,0,0,DMY,first_field_gt_12,day,5,ok
+Boletim Fevereiro/2026,2026-02,boletim_sismico_fev_2026.pdf,artificial,13,0,0,DMY,first_field_gt_12,day,13,ok
+Boletim Março/2026,2026-03,Boletim_Sismico-marco-2026.pdf,natural,6,0,0,DMY,first_field_gt_12,day,6,ok
+Boletim Março/2026,2026-03,Boletim_Sismico-marco-2026.pdf,artificial,15,0,0,DMY,first_field_gt_12,day,15,ok
+Boletim Abril/2026,2026-04,Boletim-Sismico-Edicao-abril-2026_compressed.pdf,natural,5,0,0,DMY,first_field_gt_12,day,5,ok
+Boletim Abril/2026,2026-04,Boletim-Sismico-Edicao-abril-2026_compressed.pdf,artificial,10,0,0,DMY,first_field_gt_12,day,10,ok
+Boletim Maio/2026,2026-05,Boletim-Sismico-Edicao-maio-2026_compressed.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Maio/2026,2026-05,Boletim-Sismico-Edicao-maio-2026_compressed.pdf,artificial,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Junho/2026,2026-06,Boletim-Sismico-Edicao-junho-2026_compressed.pdf,natural,6,0,0,DMY,first_field_gt_12,day,6,ok
+Boletim Junho/2026,2026-06,Boletim-Sismico-Edicao-junho-2026_compressed.pdf,artificial,12,0,0,DMY,first_field_gt_12,day,12,ok
+Boletim Julho/2026,2026-07,Boletim-Sismico-Edicao-julho-2026.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Julho/2026,2026-07,Boletim-Sismico-Edicao-julho-2026.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
+Boletim Agosto/2026,2026-08,Boletim-Sismico-Edicao-agosto-2026_compressed.pdf,natural,6,0,0,DMY,first_field_gt_12,day,6,ok
+Boletim Agosto/2026,2026-08,Boletim-Sismico-Edicao-agosto-2026_compressed.pdf,artificial,9,0,0,DMY,first_field_gt_12,day,9,ok
+Boletim Setembro/2026,2026-09,Boletim-Sismico-Edicao-setembro-2026_compressed.pdf,natural,4,0,0,DMY,first_field_gt_12,day,4,ok
+Boletim Setembro/2026,2026-09,Boletim-Sismico-Edicao-setembro-2026_compressed.pdf,artificial,11,0,0,DMY,first_field_gt_12,day,11,ok
+Boletim Outubro/2026,2026-10,Boletim-Sismico-Edicao-outubro-2026_compressed.pdf,natural,7,0,0,DMY,first_field_gt_12,day,7,ok
+Boletim Outubro/2026,2026-10,Boletim-Sismico-Edicao-outubro-2026_compressed.pdf,artificial,14,0,0,DMY,first_field_gt_12,day,14,ok
