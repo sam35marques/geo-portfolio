@@ -16,6 +16,14 @@ Before modelling, each project also records its **analysis frame**: question, un
 
 ---
 
+## 2026-12-28 — Portuguese version of the site, maps and PDFs  [site]
+- Decision (author): the site has an EN | PT button. Pages, static maps, charts, web maps and one-page PDFs exist in both languages. The GitHub READMEs stay in English. English is still the default.
+- How: the same scripts draw both versions. With `GEOPORTFOLIO_LANG=pt`, `src/geoportfolio/i18n.py` looks up each sentence in `config/i18n/pt.yaml` and writes files with the suffix `_pt`. Portuguese pages are in `site/pt/`, with the same file names as the English ones.
+- Alternatives considered: separate scripts per language (two copies to maintain); automatic page translation in the browser (cannot translate images).
+- Reason: numbers always come from the script, never from the translation file, so both versions show the same results. Only the number format changes (25,827 / 25.827).
+- Check: the English images did not change; sentences without a translation are listed when the script ends.
+- Consequence: when an English page or map text changes, the Portuguese page or `pt.yaml` must change too.
+
 ## 2026-12-28 — Full 5 km building export and main map  [P02]
 - Decision: use a separate Open Buildings export for Project 2 that covers the whole 5 km zone (`gee_open_buildings_5km.js`). The Project 1 file is unchanged. This replaces the partial coverage described in the 2026-12-23 entry.
 - Check: both exports hold the same number of buildings in their common area; step 6 stops if they differ.
