@@ -2,10 +2,14 @@
 title: "Geospatial analysis for hazard exposure and land change"
 ---
 
-GIS analyst and geographer based in Montes Claros, Brazil. I build open, reproducible case studies with Python: hazard exposure, population on H3 grids, land-use scenarios and urban heat.
+GIS analyst and geographer based in Montes Claros, Brazil. I build open, reproducible case studies with Python: hazard exposure, seismicity, population on H3 grids, land-use scenarios and urban heat.
 
 **First case study:** [Hazard exposure in Montes Claros](projects/hazard-exposure-montes-claros.qmd). About 25,800 residents live in buildings on flood-prone low ground or steep slopes.
 
 [![](projects/hazard-exposure-montes-claros/hero_exposure_h3.png){fig-alt="Hazard exposure map of Montes Claros"}](projects/hazard-exposure-montes-claros.qmd)
+
+**Second case study:** [Seismicity in Montes Claros, 2014–2026](projects/seismicity-montes-claros.qmd). Quarry blasts make up 1,662 of the 1,706 seismic events published for the city.
+
+[![](projects/seismicity-montes-claros/hero_blast_proximity.png){fig-alt="Map of quarry-blast clusters and nearby buildings in Montes Claros"}](projects/seismicity-montes-claros.qmd)
 
 More case studies are in progress. See [Projects](projects.qmd).
