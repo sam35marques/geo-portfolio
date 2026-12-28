@@ -1,0 +1,48 @@
+# Projeto 2 — parâmetros da análise sísmica (Montes Claros / NES-Unimontes).
+crs_metric: "EPSG:31983"
+
+qa:
+  # mesmo evento em duas edições: mesma hora e epicentros a até esta distância (graus)
+  same_event_max_deg: 0.1
+  # alguns boletins mensais de 2023 trazem a hora 3 h adiante da edição anual (UTC?)
+  time_offset_h: 3
+  # detonação com magnitude acima disto é marcada (não é apagada nem corrigida)
+  artificial_mag_flag: 3.5
+  # ano digitado errado na fonte: "boletim de origem" -> ano correto (o da edição;
+  # a posição da linha na tabela, que é cronológica, confirma)
+  fix_year_to_edition: true
+
+mining:
+  # SIGMINE pelo serviço REST oficial da ANM (camada 0 = processos minerários ativos)
+  service: "https://geo.anm.gov.br/arcgis/rest/services/SIGMINE/dados_anm/MapServer/0"
+  municipality: "data/raw/boundaries/ibge/municipio_3143302.geojson"
+  raw_dir: "data/raw/mining/anm_sigmine"
+  sigmine_file: "sigmine_montes_claros_2026-12-23.geojson"   # cópia usada nos resultados
+  active_phase: "CONCESSÃO DE LAVRA"   # fase que autoriza extrair em escala industrial
+
+clusters:
+  # DBSCAN nas detonações com coordenadas (jan–ago/2022)
+  eps_m: 200            # distância para dois pontos serem vizinhos
+  min_samples: 5        # vizinhos mínimos (com o próprio ponto) para formar um núcleo
+  eps_m_sensitivity: [100, 150, 200, 250, 300]
+  min_samples_sensitivity: [5, 10]
+
+proximity:
+  radii_m: [1000, 2000, 5000]
+  confidence: [0.65, 0.70, 0.75]     # Open Buildings, mesma sensibilidade do Projeto 1
+  confidence_main: 0.75
+  # export próprio do P02 (scripts/gee_open_buildings_5km.js): cobre todo o raio de 5 km.
+  # Enquanto o arquivo não existe, o passo 6 usa o do Projeto 1 (cobertura parcial).
+  open_buildings: "data/raw/buildings/open_buildings/open_buildings_v3_p02_blast_5km.csv"
+  open_buildings_bbox_4326: [-43.9482, -16.7361, -43.8364, -16.6241]
+
+time:
+  # anos com registro incompleto, segundo as observações dos próprios boletins
+  incomplete_years:
+    2014: "stations off or partly off in 5 months"
+    2015: "stations off until part of May"
+    2016: "stations off in parts of May and June"
+    2019: "stations off or partly off in 6 months"
+    2026: "bulletins up to October"
+  missing_years: [2018]              # nenhum boletim publicado
+  blast_hours: [11, 12, 15, 16, 17]  # horas (início) em que se concentram as detonações

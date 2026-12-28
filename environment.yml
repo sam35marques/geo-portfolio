@@ -23,6 +23,8 @@ dependencies:
   # --- hidrologia / terreno ---
   - pysheds
   - whitebox
+  # --- agrupamento (DBSCAN, Projeto 2) ---
+  - scikit-learn
   # --- dados e tabelas ---
   - numpy
   - pandas

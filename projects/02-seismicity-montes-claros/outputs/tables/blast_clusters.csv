@@ -1,0 +1,3 @@
+cluster,events,first_date,last_date,centre_lat,centre_lon,median_dist_to_centre_m,max_dist_to_centre_m,median_magnitude,in_mining_concession
+A,76,2022-01-08,2022-08-30,-16.6765,-43.89445,171,495,1.3,76
+B,40,2022-01-03,2022-08-30,-16.68307,-43.89007,166,396,1.3,40

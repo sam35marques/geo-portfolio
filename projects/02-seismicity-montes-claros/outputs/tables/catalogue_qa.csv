@@ -1,0 +1,17 @@
+item,count
+rows_extracted,2590
+events,2090
+rows_merged_as_duplicates,500
+natural,428
+artificial,1662
+artificial_with_coordinates,118
+natural_without_coordinates,0
+flag:municipality_from_table_title,20
+flag:magnitude_differs_between_editions,15
+flag:time_basis_uncertain,8
+flag:monthly_time_3h_ahead,5
+flag:year_corrected,2
+flag:same_second_pair,2
+flag:magnitude_outlier,1
+flag:outside_minas_gerais,1
+flag:date_differs_24h,1
