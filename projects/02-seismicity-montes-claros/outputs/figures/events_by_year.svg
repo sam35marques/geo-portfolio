@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="288pt" height="192pt" viewBox="0 0 288 192" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T10:04:01.361156</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 192 
+L 288 192 
+L 288 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.52 97.74116 
+L 279.36 97.74116 
+L 279.36 38.8014 
+L 11.52 38.8014 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.694545 97.74116 
+L 36.752418 97.74116 
+L 36.752418 81.071329 
+L 23.694545 81.071329 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00; opacity: 0.4"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.897299 97.74116 
+L 55.955171 97.74116 
+L 55.955171 69.878728 
+L 42.897299 69.878728 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00; opacity: 0.4"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 62.100052 97.74116 
+L 75.157924 97.74116 
+L 75.157924 67.497324 
+L 62.100052 67.497324 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00; opacity: 0.4"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 81.302805 97.74116 
+L 94.360677 97.74116 
+L 94.360677 65.35406 
+L 81.302805 65.35406 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 119.708311 97.74116 
+L 132.766183 97.74116 
+L 132.766183 72.021992 
+L 119.708311 72.021992 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00; opacity: 0.4"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 138.911064 97.74116 
+L 151.968936 97.74116 
+L 151.968936 57.733565 
+L 138.911064 57.733565 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 158.113817 97.74116 
+L 171.171689 97.74116 
+L 171.171689 50.589352 
+L 158.113817 50.589352 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 177.31657 97.74116 
+L 190.374442 97.74116 
+L 190.374442 56.066582 
+L 177.31657 56.066582 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 196.519323 97.74116 
+L 209.577195 97.74116 
+L 209.577195 62.020093 
+L 196.519323 62.020093 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 215.722076 97.74116 
+L 228.779948 97.74116 
+L 228.779948 62.734515 
+L 215.722076 62.734515 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 234.924829 97.74116 
+L 247.982701 97.74116 
+L 247.982701 62.496374 
+L 234.924829 62.496374 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 254.127582 97.74116 
+L 267.185455 97.74116 
+L 267.185455 69.640588 
+L 254.127582 69.640588 
+z
+" clip-path="url(#p64069f832f)" style="fill: #d55e00; opacity: 0.4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_15">
+    <path d="M 11.52 97.74116 
+L 279.36 97.74116 
+" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="30.223482" y="78.499304" transform="rotate(-0 30.223482 78.499304)">70</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="49.426235" y="67.306703" transform="rotate(-0 49.426235 67.306703)">117</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="68.628988" y="64.925299" transform="rotate(-0 68.628988 64.925299)">127</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="87.831741" y="62.782035" transform="rotate(-0 87.831741 62.782035)">136</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #6b6b6b" transform="translate(104.154806 90.949998)">no</text>
+    <text style="font-size: 5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #6b6b6b" transform="translate(102.171213 96.360545)">data</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="126.237247" y="69.449967" transform="rotate(-0 126.237247 69.449967)">108</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="145.44" y="55.16154" transform="rotate(-0 145.44 55.16154)">168</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="164.642753" y="48.017327" transform="rotate(-0 164.642753 48.017327)">198</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="183.845506" y="53.494557" transform="rotate(-0 183.845506 53.494557)">175</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="203.048259" y="59.448068" transform="rotate(-0 203.048259 59.448068)">150</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="222.251012" y="60.16249" transform="rotate(-0 222.251012 60.16249)">147</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="241.453765" y="59.924349" transform="rotate(-0 241.453765 59.924349)">148</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="260.656518" y="67.068563" transform="rotate(-0 260.656518 67.068563)">118</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="11.52" y="33.8014" transform="rotate(-0 11.52 33.8014)">Quarry blasts</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_16">
+    <path d="M 11.52 159.36 
+L 279.36 159.36 
+L 279.36 120.51334 
+L 11.52 120.51334 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 23.694545 159.36 
+L 36.752418 159.36 
+L 36.752418 128.282672 
+L 23.694545 128.282672 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2; opacity: 0.4"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 42.897299 159.36 
+L 55.955171 159.36 
+L 55.955171 144.561272 
+L 42.897299 144.561272 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2; opacity: 0.4"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 62.100052 159.36 
+L 75.157924 159.36 
+L 75.157924 159.36 
+L 62.100052 159.36 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2; opacity: 0.4"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 81.302805 159.36 
+L 94.360677 159.36 
+L 94.360677 147.521018 
+L 81.302805 147.521018 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 119.708311 159.36 
+L 132.766183 159.36 
+L 132.766183 156.400254 
+L 119.708311 156.400254 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2; opacity: 0.4"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 138.911064 159.36 
+L 151.968936 159.36 
+L 151.968936 159.36 
+L 138.911064 159.36 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 158.113817 159.36 
+L 171.171689 159.36 
+L 171.171689 159.36 
+L 158.113817 159.36 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 177.31657 159.36 
+L 190.374442 159.36 
+L 190.374442 156.400254 
+L 177.31657 156.400254 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 196.519323 159.36 
+L 209.577195 159.36 
+L 209.577195 159.36 
+L 196.519323 159.36 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 215.722076 159.36 
+L 228.779948 159.36 
+L 228.779948 159.36 
+L 215.722076 159.36 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 234.924829 159.36 
+L 247.982701 159.36 
+L 247.982701 157.880127 
+L 234.924829 157.880127 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 254.127582 159.36 
+L 267.185455 159.36 
+L 267.185455 159.36 
+L 254.127582 159.36 
+z
+" clip-path="url(#pea0ee72ef2)" style="fill: #0072b2; opacity: 0.4"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_14">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="30.223482" y="166.86415" transform="rotate(-0 30.223482 166.86415)">2014</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="49.426235" y="166.86415" transform="rotate(-0 49.426235 166.86415)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="68.628988" y="166.86415" transform="rotate(-0 68.628988 166.86415)">2016</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17"/>
+     <g id="text_18">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="87.831741" y="166.86415" transform="rotate(-0 87.831741 166.86415)">2017</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="107.034494" y="166.86415" transform="rotate(-0 107.034494 166.86415)">2018</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_19"/>
+     <g id="text_20">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="126.237247" y="166.86415" transform="rotate(-0 126.237247 166.86415)">2019</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_20"/>
+     <g id="text_21">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="145.44" y="166.86415" transform="rotate(-0 145.44 166.86415)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_21"/>
+     <g id="text_22">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="164.642753" y="166.86415" transform="rotate(-0 164.642753 166.86415)">2021</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_22"/>
+     <g id="text_23">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="183.845506" y="166.86415" transform="rotate(-0 183.845506 166.86415)">2022</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_23"/>
+     <g id="text_24">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="203.048259" y="166.86415" transform="rotate(-0 203.048259 166.86415)">2023</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_24"/>
+     <g id="text_25">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="222.251012" y="166.86415" transform="rotate(-0 222.251012 166.86415)">2024</text>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_25"/>
+     <g id="text_26">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="241.453765" y="166.86415" transform="rotate(-0 241.453765 166.86415)">2025</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_26"/>
+     <g id="text_27">
+      <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="260.656518" y="166.86415" transform="rotate(-0 260.656518 166.86415)">2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_29">
+    <path d="M 11.52 159.36 
+L 279.36 159.36 
+" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="30.223482" y="126.192881" transform="rotate(-0 30.223482 126.192881)">21</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="49.426235" y="142.471482" transform="rotate(-0 49.426235 142.471482)">10</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="68.628988" y="157.270209" transform="rotate(-0 68.628988 157.270209)">0</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="87.831741" y="145.431227" transform="rotate(-0 87.831741 145.431227)">8</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #6b6b6b" transform="translate(104.154806 152.568838)">no</text>
+    <text style="font-size: 5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #6b6b6b" transform="translate(102.171213 157.979385)">data</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="126.237247" y="154.310464" transform="rotate(-0 126.237247 154.310464)">2</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="145.44" y="157.270209" transform="rotate(-0 145.44 157.270209)">0</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="164.642753" y="157.270209" transform="rotate(-0 164.642753 157.270209)">0</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="183.845506" y="154.310464" transform="rotate(-0 183.845506 154.310464)">2</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="203.048259" y="157.270209" transform="rotate(-0 203.048259 157.270209)">0</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="222.251012" y="157.270209" transform="rotate(-0 222.251012 157.270209)">0</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="241.453765" y="155.790337" transform="rotate(-0 241.453765 155.790337)">1</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="260.656518" y="157.270209" transform="rotate(-0 260.656518 157.270209)">0</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="11.52" y="115.51334" transform="rotate(-0 11.52 115.51334)">Natural earthquakes</text>
+   </g>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 8px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="8.64" y="14.65625" transform="rotate(-0 8.64 14.65625)">Blasts every year, few natural earthquakes in the city</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 5.5px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b6b6b" x="8.64" y="24.949022" transform="rotate(-0 8.64 24.949022)">Events per year in Montes Claros. Pale bars: incomplete record (stations off, or year not finished).</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 4.2px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #6b6b6b" transform="translate(8.64 181.940689)">The two panels have different vertical scales. Pale years: station outages reported in the bulletins (2014, 2015, 2016, 2019) and 2026 up to</text>
+   <text style="font-size: 4.2px; font-family: 'Source Sans 3', 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; fill: #6b6b6b" transform="translate(8.64 187.053615)">October  ·  Data: NES/Unimontes seismic bulletins, 2014 to October 2026  ·  Chart: Samuel Marques</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p64069f832f">
+   <rect x="11.52" y="38.8014" width="267.84" height="58.93976"/>
+  </clipPath>
+  <clipPath id="pea0ee72ef2">
+   <rect x="11.52" y="120.51334" width="267.84" height="38.84666"/>
+  </clipPath>
+ </defs>
+</svg>
